@@ -20,7 +20,7 @@ $$('[data-icon]').forEach(i=>i.outerHTML=icon(i.dataset.icon));
 const fold = text => text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[ʻ’'-]/g,'');
 const esc = s => s.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 const get = id=>fichas.find(f=>f.id===Number(id));
-const terms = {1:'banshees',5:'pixies',8:'nueva zelanda maori',9:'unicornios',11:'tengus',12:'alienigena ovni',13:'fairy',18:'gnomos',21:'trasgos',22:'kappas',34:'long dragon oriental',35:'vampiro zombi',39:'big foot',42:'brasil',55:'antartico',56:'aliens marcianos',57:'aliens selenitas'};
+const terms = {1:'banshees',5:'pixies',8:'nueva zelanda maori',9:'unicornios',11:'tengus',12:'alienigena ovni',13:'fairy',18:'gnomos',21:'trasgos',22:'kappas',34:'long dragon oriental',35:'vampiro zombi',39:'big foot',42:'brasil',55:'antartico',56:'aliens marcianos',57:'aliens selenitas',88:'vampiros dracula vlad tepes strigoi moroi vrykolakas upir nosferatu orlok carmilla lestat lord ruthven varney mercy brown'};
 for(const f of fichas){
   f.slug=fold(f.name).replace(/[^a-z0-9]+/g,'-');
   f.index=fold([f.name,f.name+'s',...f.regions,f.origin,f.family,f.kind,f.alias,f.title,f.lead,f.story,f.note,terms[f.id]].join(' '));
@@ -36,6 +36,7 @@ for(const select of [family,kind]){
 }
 $('#regions').innerHTML=regions.map((r,i)=>`<button data-region="${r}">${i===0?icon('globe'):i===7?icon('planet'):''}${r}</button>`).join('');
 function artwork(f,variant=0){
+  if(dossiers[f.id])return '<span class="art art-archive" role="img" aria-label="Fotograma de Nosferatu (1922)" style="background-image:url(img/vampiro/orlok.jpg)"></span>';
   if(f.atlas){const n=f.cell+12*variant;return `<span class="art art-new" role="img" aria-label="${variant?'Escena de':'Retrato de'} ${esc(f.name)}" style="background-image:url(img/atlas-${f.atlas}.webp);background-position:${n%4*100/3}% ${Math.floor(n/4)*20}%"></span>`;}
   const n=f.id-1;
   return `<span class="art" role="img" aria-label="Ilustración de ${f.name}" style="background-image:url(img/lamina-${1+Math.floor(n/12)}.webp);background-position:${n%4*100/3}% ${Math.floor(n%12/4)*50}%"></span>`;
@@ -111,6 +112,8 @@ document.addEventListener('click',e=>{
   if(d.region){state.region=d.region;filterResults()}
   else if(d.view){reset();state.view=d.view;selectPage()}
   else if(d.page){state.page=Number(d.page);selectPage()}
+  else if(d.section){document.getElementById(d.section)?.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})}
+  else if(d.vampGallery!==undefined){const doc=dossiers[88],i=Number(d.vampGallery);if(doc.gallery[i]){$('#vamp-gallery-view').innerHTML=vampGallery(doc,i);$$('[data-vamp-gallery]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));$('#vamp-gallery-view').scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})}}
   else if(d.art!==undefined){const f=fichas.find(x=>x.slug===location.hash.slice(1));if(f?.atlas){$('#reader .portrait .art').outerHTML=artwork(f,Number(d.art));$('#reader [data-art]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));}}
   else if(b.classList.contains('reset')){reset();render()}
   else if(d.save){
@@ -127,7 +130,7 @@ document.addEventListener('click',e=>{
   else if(b.id==='about')location.hash='fuentes';
 });
 const about=`<div class="copy"><div class="label">Arcana</div><h2 id="name">Cómo leer el bestiario</h2>
-<p>Estas ${fichas.length} fichas reúnen relatos orales, testimonios históricos, tradiciones religiosas vivas, literatura y leyendas modernas. Las ilustraciones se han creado con IA para esta guía y se toman libertades artísticas; no son representaciones históricas. Las nuevas fichas incluyen un retrato y una escena alternativa.</p>
+<p>Estas ${fichas.length} fichas reúnen relatos orales, testimonios históricos, tradiciones religiosas vivas, literatura y leyendas modernas. La mayoría de las ilustraciones de las fichas breves se han creado con IA y se toman libertades artísticas. La ficha ampliada del vampiro utiliza exclusivamente imágenes de archivo con créditos y fuentes reales. Otras fichas incluyen un retrato y una escena alternativa.</p>
 <h3>El lugar y el relato</h3><p>Una región indica dónde se cuenta una historia o dónde se sitúa. Cuando son lugares distintos, como en el Ningen, la ficha explica la diferencia. Una misma criatura puede aparecer en varias regiones.</p>
 <h3>Lecturas y variantes</h3><p>Cada ficha enlaza las fuentes de su texto, desde museos y archivos hasta obras literarias y recopilaciones de folclore. Algunas están en otros idiomas o en PDF. Elegimos versiones concretas de cada tradición. Pueden existir otras en la misma comunidad.</p>
 <h3>Tu colección</h3><p>Los marcadores se guardan en este navegador si permite almacenamiento local. No necesitas cuenta. Puedes compartir cada ficha copiando su dirección.</p></div>`;
@@ -137,8 +140,10 @@ function route(){
     if(reader.open)reader.close();
     document.title='Arcana · Bestiario del mundo';return;
   }
+  const dossier=f&&dossiers[f.id];
+  reader.classList.toggle('reader-dossier',!!dossier);
   document.title=(f?.name||'Fuentes')+' · Arcana';
-  $('#sheet').innerHTML=`<button class="close" aria-label="Cerrar">${icon('close')}</button>`+(f?
+  $('#sheet').innerHTML=`<button class="close" aria-label="Cerrar">${icon('close')}</button>`+(dossier?dossierView(f,dossier):f?
     `<div class="detail"><div class="portrait">${artwork(f)}${bookmark(f)}${f.atlas?`<div class="gallery-switch" role="group" aria-label="Ilustraciones de ${esc(f.name)}"><button data-art="0" aria-pressed="true">Retrato</button><button data-art="1" aria-pressed="false">Escena</button></div><p class="art-credit">Interpretaciones originales · IA</p>`:''}</div>
     <div class="copy">
     <div class="label">Ficha ${String(f.id).padStart(2,'0')} · ${f.kind}</div>
@@ -162,3 +167,4 @@ reader.addEventListener('cancel',e=>{e.preventDefault();closeSheet()});
 reader.onclick=e=>{if(e.target===reader)closeSheet()};
 window.addEventListener('hashchange',route);
 render();route();
+

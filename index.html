@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arcana · Bestiario del mundo</title>
+<meta name="description" content="Descubre 60 criaturas de mitos, leyendas y literatura. Una guía visual en español con historias, ilustraciones y fuentes de todo el mundo.">
+<meta name="theme-color" content="#122f29">
+<link rel="icon" href="arcana.svg">
+<link rel="preload" href="img/portada.webp" as="image">
+<link rel="stylesheet" href="estilo.css">
+<script defer src="datos.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="./"><img src="arcana.svg" width="46" height="46" alt="">Arcana</a>
+<nav aria-label="Principal">
+<button data-view="all"><i data-icon="book"></i>Bestiario</button>
+<button data-view="az"><i data-icon="list"></i>Índice A–Z</button>
+<button data-view="saved"><i data-icon="mark"></i>Guardados <b id="num"></b></button>
+</nav>
+<button id="random"><i data-icon="dice"></i>Al azar</button>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<div class="label"><i data-icon="spark"></i> Enciclopedia ilustrada <span></span></div>
+<h1>Bestiario <em>del mundo</em></h1>
+<p>Explora el origen y las historias de 60 criaturas<br class="desk"> de la mitología, el folclore y la fantasía.</p>
+<label class="search"><i data-icon="search"></i><input id="query" type="search" placeholder="Buscar criatura, origen o leyenda…" aria-label="Buscar por nombre, origen o leyenda" autocomplete="off"><kbd>/</kbd></label>
+</div></section>
+<div class="wrap" id="catalog">
+<div class="tools">
+<div id="regions" role="group" aria-label="Regiones"></div>
+<button id="filter" aria-controls="filters" aria-expanded="false"><i data-icon="filter"></i>Filtros <span></span></button>
+</div>
+<div id="filters" hidden>
+<label>Tipo de ser<select id="family"><option value="">Todos los tipos</option></select></label>
+<label>Tipo de relato<select id="kind"><option value="">Todos los relatos</option></select></label>
+<label>Orden<select id="sort"><option value="">Selección editorial</option><option value="az">Nombre A–Z</option><option value="za">Nombre Z–A</option></select></label>
+<button class="link reset">Restablecer</button>
+</div>
+<div id="summary"><h2 id="heading"></h2><span id="results" role="status"></span><button class="link reset" hidden>Limpiar filtros</button></div>
+<div id="grid"></div>
+<nav id="pages" aria-label="Paginación"></nav>
+<noscript>Activa JavaScript para consultar las fichas y sus fuentes.</noscript>
+</div></main>
+<footer><div class="wrap"><span>Arcana · Bestiario del mundo</span><button id="about">Sobre el bestiario y sus fuentes</button></div></footer>
+<dialog id="reader" aria-labelledby="name"><div id="sheet"></div></dialog>
+<script>document.documentElement.classList.add('js')</script>
+</body></html>

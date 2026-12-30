@@ -141,3 +141,32 @@ header{position:sticky;top:0;z-index:5}
 @media(max-width:760px){#catalog{scroll-margin-top:104px}}
 @media(max-height:550px){header{position:relative}#catalog{scroll-margin-top:0}}
 @media(max-width:370px){.hero .search{padding:0 10px}.hero .search svg{width:18px}}
+
+/* Paleta nocturna: bosque, tinta y oro envejecido. */
+:root{color-scheme:dark;--ink:#d8d1bd;--green:#365d4d;--gold:#d4b37b;--rule:#394940;--paper:#141c19;--surface:#202b25;--muted-text:#bcb9a9}
+body{background:var(--paper);color:var(--ink)}
+header{background:#101f19;color:var(--ink);border-bottom-color:#53604b}
+.bar nav button{color:#c7c9bd}.bar nav button[aria-pressed=true],.bar button:hover{color:var(--gold)}
+#random{border-color:#826e4a}#random:hover{background:#d4b37b14}
+.hero{background-color:#14221b;background-image:linear-gradient(90deg,#0d1a15fa 0%,#13231bea 38%,#14221b8c 70%,#10201965 100%),url(img/portada.webp);border-bottom-color:var(--rule)}
+.hero h1{color:#e0d9c5;text-shadow:0 2px 12px #080f0bc0}.hero h1 em{color:#b6cba3}.hero p{color:#c8c8b7;text-shadow:0 1px 5px #0b130e}
+.label,h4{color:var(--gold)}.label span{background:linear-gradient(90deg,var(--gold),transparent)}
+.search{background:#1b2923f5;border-color:#536451;box-shadow:0 4px 16px #0004;color:var(--ink)}
+.search:focus-within{box-shadow:0 0 0 3px #a0bb7550}
+input::placeholder{color:#a7afa0}kbd{background:#25342c;border-color:#49594c;color:#b9c3ad}
+.tools button,#pages button{background:#1d2923;border-color:var(--rule)}
+.tools button:hover,#pages button:enabled:hover{border-color:#9bb287}
+.tools button[aria-pressed=true],#pages [aria-current],#filter[aria-expanded=true]{background:var(--green);color:#e9dfc6;border-color:#789375}
+#filters{background:var(--surface);border:1px solid var(--rule)}
+select{background:#1a251f;border-color:#536451;color:var(--ink)}
+#results{background:#293b30;color:#c1d0ad}.link{color:#b8cba1}
+article{box-shadow:0 3px 12px #060e0a70;background:#182b22}.caption{color:#e5ddca}.caption span{color:#d7c8a9}
+.save,.close{color:#ded3b7;background:#15251cdb;border-color:#b3ae8066}.save:hover,.close:hover{background:#344a37}
+footer{background:#101b16;color:#c4c0ac;border-top:1px solid var(--rule)}
+.mini small{color:#aebcac}.mini:hover,.source:hover{color:var(--gold)}
+dialog{background:var(--paper);color:var(--ink);border:1px solid var(--rule)}
+dialog::backdrop{background:#030b08d9}
+.copy p,.copy aside{color:#c8c5b5}.copy .origin{color:#b4c9a8}.copy .alias{color:#c5b18d}
+.copy aside{background:#252f27;border-left-color:#ac8c55}.source{color:#b7cba7}
+@media(max-width:760px){.hero{background-image:linear-gradient(90deg,#0d1a15fa 0%,#14231be8 42%,#14231b71 75%),url(img/portada.webp)}}
+@media(max-width:550px){.hero{background-image:linear-gradient(0deg,#14221b 0%,#14221be8 15%,transparent 55%),linear-gradient(90deg,#0d1a15fa 1%,#14231be8 40%,#14231b78 76%),url(img/portada.webp)}}

@@ -35,7 +35,8 @@ for(const select of [family,kind]){
   [...new Set(fichas.map(f=>f[select.id]))].sort((a,b)=>a.localeCompare(b,'es')).forEach(v=>select.add(new Option(v,v)));
 }
 $('#regions').innerHTML=regions.map((r,i)=>`<button data-region="${r}">${i===0?icon('globe'):i===7?icon('planet'):''}${r}</button>`).join('');
-function artwork(f){
+function artwork(f,variant=0){
+  if(f.atlas){const n=f.cell+12*variant;return `<span class="art art-new" role="img" aria-label="${variant?'Escena de':'Retrato de'} ${esc(f.name)}" style="background-image:url(img/atlas-${f.atlas}.webp);background-position:${n%4*100/3}% ${Math.floor(n/4)*20}%"></span>`;}
   const n=f.id-1;
   return `<span class="art" role="img" aria-label="Ilustración de ${f.name}" style="background-image:url(img/lamina-${1+Math.floor(n/12)}.webp);background-position:${n%4*100/3}% ${Math.floor(n%12/4)*50}%"></span>`;
 }
@@ -80,7 +81,7 @@ function render(){
   grid.innerHTML=matches.slice(offset,offset+size).map(az?mini:card).join('')||
     `<div class="empty">${icon(only?'mark':'search')}<h3>${only&&!saved.size?'Todavía no tienes fichas guardadas':'Sin coincidencias'}</h3><p>${only&&!saved.size?'Usa el marcapáginas de cada ilustración para volver a ella.':'Prueba con otro nombre o amplía la región.'}</p><button class="link" data-view="all">Ver todo el bestiario</button></div>`;
   $('#pages').innerHTML=pages<=1?'':`<button data-page="${state.page-1}" aria-label="Anterior" ${state.page===1?'disabled':''}>${icon('prev')}</button>`+
-    Array.from({length:pages},(_,i)=>`<button data-page="${i+1}" ${i+1===state.page?'aria-current="page"':''}>${i+1}</button>`).join('')+
+    Array.from({length:pages},(_,i)=>i+1).filter(p=>p===1||p===pages||Math.abs(p-state.page)<=1).map((p,i,arr)=>(i>0&&p-arr[i-1]>1?'<span class="dots" aria-hidden="true">…</span>':'')+`<button data-page="${p}" ${p===state.page?'aria-current="page"':''}>${p}</button>`).join('')+
     `<button data-page="${state.page+1}" aria-label="Siguiente" ${state.page===pages?'disabled':''}>${icon('next')}</button>`;
 }
 function reset(){
@@ -110,6 +111,7 @@ document.addEventListener('click',e=>{
   if(d.region){state.region=d.region;filterResults()}
   else if(d.view){reset();state.view=d.view;selectPage()}
   else if(d.page){state.page=Number(d.page);selectPage()}
+  else if(d.art!==undefined){const f=fichas.find(x=>x.slug===location.hash.slice(1));if(f?.atlas){$('#reader .portrait .art').outerHTML=artwork(f,Number(d.art));$('#reader [data-art]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));}}
   else if(b.classList.contains('reset')){reset();render()}
   else if(d.save){
     const id=Number(d.save);
@@ -125,7 +127,7 @@ document.addEventListener('click',e=>{
   else if(b.id==='about')location.hash='fuentes';
 });
 const about=`<div class="copy"><div class="label">Arcana</div><h2 id="name">Cómo leer el bestiario</h2>
-<p>Estas 60 fichas reúnen relatos orales, testimonios históricos, tradiciones religiosas vivas, literatura y leyendas modernas. Las ilustraciones se han creado con IA para esta guía y se toman libertades artísticas.</p>
+<p>Estas ${fichas.length} fichas reúnen relatos orales, testimonios históricos, tradiciones religiosas vivas, literatura y leyendas modernas. Las ilustraciones se han creado con IA para esta guía y se toman libertades artísticas; no son representaciones históricas. Las nuevas fichas incluyen un retrato y una escena alternativa.</p>
 <h3>El lugar y el relato</h3><p>Una región indica dónde se cuenta una historia o dónde se sitúa. Cuando son lugares distintos, como en el Ningen, la ficha explica la diferencia. Una misma criatura puede aparecer en varias regiones.</p>
 <h3>Lecturas y variantes</h3><p>Cada ficha enlaza las fuentes de su texto, desde museos y archivos hasta obras literarias y recopilaciones de folclore. Algunas están en otros idiomas o en PDF. Elegimos versiones concretas de cada tradición. Pueden existir otras en la misma comunidad.</p>
 <h3>Tu colección</h3><p>Los marcadores se guardan en este navegador si permite almacenamiento local. No necesitas cuenta. Puedes compartir cada ficha copiando su dirección.</p></div>`;
@@ -137,7 +139,7 @@ function route(){
   }
   document.title=(f?.name||'Fuentes')+' · Arcana';
   $('#sheet').innerHTML=`<button class="close" aria-label="Cerrar">${icon('close')}</button>`+(f?
-    `<div class="detail"><div class="portrait">${artwork(f)}${bookmark(f)}</div>
+    `<div class="detail"><div class="portrait">${artwork(f)}${bookmark(f)}${f.atlas?`<div class="gallery-switch" role="group" aria-label="Ilustraciones de ${esc(f.name)}"><button data-art="0" aria-pressed="true">Retrato</button><button data-art="1" aria-pressed="false">Escena</button></div><p class="art-credit">Interpretaciones originales · IA</p>`:''}</div>
     <div class="copy">
     <div class="label">Ficha ${String(f.id).padStart(2,'0')} · ${f.kind}</div>
     <h2 id="name">${f.name}</h2><p class="origin">${icon('pin')}${f.origin} · ${f.family}</p>

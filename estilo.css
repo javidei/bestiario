@@ -170,3 +170,12 @@ dialog::backdrop{background:#030b08d9}
 .copy aside{background:#252f27;border-left-color:#ac8c55}.source{color:#b7cba7}
 @media(max-width:760px){.hero{background-image:linear-gradient(90deg,#0d1a15fa 0%,#14231be8 42%,#14231b71 75%),url(img/portada.webp)}}
 @media(max-width:550px){.hero{background-image:linear-gradient(0deg,#14221b 0%,#14221be8 15%,transparent 55%),linear-gradient(90deg,#0d1a15fa 1%,#14231be8 40%,#14231b78 76%),url(img/portada.webp)}}
+
+/* Galería de dos vistas para la ampliación. */
+.art.art-new{background-size:400% 600%}
+.gallery-switch{display:flex;gap:7px;justify-content:center;padding:11px 8px 4px;position:relative;background:var(--paper)}
+.gallery-switch button{white-space:normal;flex:1;background:var(--surface);border:1px solid var(--rule);padding:8px 10px;border-radius:7px;color:var(--ink);font-size:13px}
+.gallery-switch button[aria-pressed=true]{background:var(--green);border-color:#819675;color:#e9dfc6}
+.art-credit{text-align:center;background:var(--paper);font:11px/1.5 Arial;color:var(--muted-text);padding:4px 8px 12px}
+#pages .dots{color:var(--muted-text);align-self:center;font-size:13px}
+@media(max-width:550px){#pages{flex-wrap:wrap;justify-content:center;gap:5px}.gallery-switch{padding:9px 10px 4px}}

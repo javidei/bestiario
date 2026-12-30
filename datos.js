@@ -1651,5 +1651,2359 @@ const fichas = [
       24,
       27
     ]
+  },
+  {
+    "id": 61,
+    "name": "Minotauro",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Creta, Grecia",
+    "family": "Híbridos",
+    "kind": "Mitología",
+    "alias": "Asterión",
+    "title": "El habitante del laberinto",
+    "lead": "Un ser con cabeza de toro y cuerpo humano, encerrado por el rey Minos en un laberinto de Creta.",
+    "story": "Teseo se enfrenta a él y encuentra la salida gracias al hilo que le entrega Ariadna. El relato vincula al monstruo con el poder de Minos y el tributo de Atenas.",
+    "note": "Asterión es un nombre que aparece en algunas fuentes antiguas; no hay una única versión del relato.",
+    "sources": [
+      [
+        "Minotauro - Enciclopedia - Treccani",
+        "https://www.treccani.it/enciclopedia/minotauro/"
+      ],
+      [
+        "Theoi · Textos clásicos y bestiario griego",
+        "https://www.theoi.com/greek-mythology/bestiary.html"
+      ]
+    ],
+    "more": [
+      3,
+      62
+    ],
+    "atlas": 1,
+    "cell": 0
+  },
+  {
+    "id": 62,
+    "name": "Medusa",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Grecia antigua",
+    "family": "Híbridos",
+    "kind": "Mitología",
+    "alias": "Gorgona",
+    "title": "La mirada de piedra",
+    "lead": "Una de las tres gorgonas, reconocible por su cabello de serpientes y su mirada capaz de petrificar.",
+    "story": "Perseo logra vencerla sin mirarla directamente, utilizando una superficie reflectante. De su muerte surge Pegaso en la tradición griega.",
+    "note": "La transformación de una mujer en gorgona es una versión tardía; los relatos antiguos no siempre la describen así.",
+    "sources": [
+      [
+        "Medusa",
+        "https://www.worldhistory.org/trans/es/1-11medusa854/medusa/"
+      ],
+      [
+        "Theoi · Textos clásicos y bestiario griego",
+        "https://www.theoi.com/greek-mythology/bestiary.html"
+      ]
+    ],
+    "more": [
+      69,
+      3
+    ],
+    "atlas": 1,
+    "cell": 1
+  },
+  {
+    "id": 63,
+    "name": "Cerbero",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Grecia antigua",
+    "family": "Guardianes",
+    "kind": "Mitología",
+    "alias": "Kérberos",
+    "title": "El guardián del inframundo",
+    "lead": "El perro que vigila el reino de Hades impide que los muertos regresen al mundo de los vivos.",
+    "story": "Heracles debe conducirlo fuera del inframundo como uno de sus trabajos y devolverlo después.",
+    "note": "Aunque tres cabezas son la imagen más conocida, algunos poetas antiguos le atribuyeron más.",
+    "sources": [
+      [
+        "Cerbero",
+        "https://www.worldhistory.org/trans/es/1-11209/cerbero/"
+      ],
+      [
+        "Theoi · Textos clásicos y bestiario griego",
+        "https://www.theoi.com/greek-mythology/bestiary.html"
+      ]
+    ],
+    "more": [
+      79,
+      62
+    ],
+    "atlas": 1,
+    "cell": 2
+  },
+  {
+    "id": 64,
+    "name": "Centauro",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Tesalia, Grecia",
+    "family": "Híbridos",
+    "kind": "Mitología",
+    "alias": "Kentauros",
+    "title": "Entre el hombre y el caballo",
+    "lead": "Criatura con torso humano y cuerpo equino que habita en montañas y bosques de la mitología griega.",
+    "story": "Los centauros representan temperamentos distintos. Quirón destaca por su sabiduría y por enseñar a héroes, frente a relatos de enfrentamientos con otros centauros.",
+    "note": "El personaje de Quirón no debe confundirse con todos los miembros de su especie.",
+    "sources": [
+      [
+        "Centauro - Enciclopedia - Treccani",
+        "https://www.treccani.it/enciclopedia/centauro_%28Enciclopedia-Italiana%29/"
+      ],
+      [
+        "Theoi · Textos clásicos y bestiario griego",
+        "https://www.theoi.com/greek-mythology/bestiary.html"
+      ]
+    ],
+    "more": [
+      3,
+      61
+    ],
+    "atlas": 1,
+    "cell": 3
+  },
+  {
+    "id": 65,
+    "name": "Hidra",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Lerna, Grecia",
+    "family": "Bestias",
+    "kind": "Mitología",
+    "alias": "Hidra de Lerna",
+    "title": "Las cabezas que vuelven",
+    "lead": "Serpiente monstruosa de varias cabezas asociada a una región pantanosa de Lerna.",
+    "story": "En los trabajos de Heracles, las cabezas cortadas se multiplican y el héroe precisa la ayuda de Yolao para vencerla.",
+    "note": "El número de cabezas cambia según la fuente y el artista.",
+    "sources": [
+      [
+        "La mitología contada a los niños e historia de los grandes hombres de la Grecia | Biblioteca Virtual",
+        "https://www.cervantesvirtual.com/obra-visor/la-mitologia-contada-a-los-ninos-e-historia-de-los-grandes-hombres-de-la-grecia--0/html/ff2999b4-82b1-11df-acc7-002185ce6064_3.html%26lang%3Den"
+      ],
+      [
+        "Theoi · Textos clásicos y bestiario griego",
+        "https://www.theoi.com/greek-mythology/bestiary.html"
+      ]
+    ],
+    "more": [
+      60,
+      71
+    ],
+    "atlas": 1,
+    "cell": 4
+  },
+  {
+    "id": 66,
+    "name": "Cíclope",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Grecia antigua",
+    "family": "Gigantes",
+    "kind": "Mitología",
+    "alias": "Polifemo · Kyklops",
+    "title": "Un solo ojo",
+    "lead": "Gigantes cuyo rasgo más reconocible es el único ojo situado en la frente.",
+    "story": "En la Odisea, Polifemo vive apartado y se encuentra con Odiseo; otros cíclopes son artesanos divinos relacionados con el rayo de Zeus.",
+    "note": "Los cíclopes de Homero y los de Hesíodo no cumplen el mismo papel.",
+    "sources": [
+      [
+        "Cíclope",
+        "https://www.worldhistory.org/trans/es/1-10319/ciclope/"
+      ],
+      [
+        "Theoi · Textos clásicos y bestiario griego",
+        "https://www.theoi.com/greek-mythology/bestiary.html"
+      ]
+    ],
+    "more": [
+      17,
+      62
+    ],
+    "atlas": 1,
+    "cell": 5
+  },
+  {
+    "id": 67,
+    "name": "Sirena",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Mediterráneo",
+    "family": "Híbridos",
+    "kind": "Mitología",
+    "alias": "Seirēn · sirena marina",
+    "title": "El canto de la costa",
+    "lead": "En la Grecia antigua, las sirenas atraen a los navegantes mediante un canto irresistible.",
+    "story": "Odiseo desea escuchar sus voces sin sucumbir a ellas. Los relatos posteriores mezclaron esta figura con la mujer de cola de pez.",
+    "note": "La sirena griega suele tener cuerpo de ave; la representación marina es una evolución distinta.",
+    "sources": [
+      [
+        "Base de Datos Digital de Iconografía Medieval",
+        "https://www.ucm.es/bdiconografiamedieval/sirenas"
+      ],
+      [
+        "Theoi · Textos clásicos y bestiario griego",
+        "https://www.theoi.com/greek-mythology/bestiary.html"
+      ]
+    ],
+    "more": [
+      3,
+      61
+    ],
+    "atlas": 1,
+    "cell": 6
+  },
+  {
+    "id": 68,
+    "name": "Sátiro",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Grecia antigua",
+    "family": "Humanoides",
+    "kind": "Mitología",
+    "alias": "Satyros",
+    "title": "El séquito del bosque",
+    "lead": "Espíritus masculinos vinculados a Dioniso, la música, los bosques y las fiestas.",
+    "story": "En las imágenes antiguas suelen mostrar rasgos equinos, mientras que la tradición posterior los acerca a faunos con patas de cabra.",
+    "note": "No todos los sátiros son crueles: a menudo representan el desenfreno y la comicidad.",
+    "sources": [
+      [
+        "Sátiro",
+        "https://www.worldhistory.org/trans/es/1-649/satiro/"
+      ],
+      [
+        "Theoi · Textos clásicos y bestiario griego",
+        "https://www.theoi.com/greek-mythology/bestiary.html"
+      ]
+    ],
+    "more": [
+      83,
+      20
+    ],
+    "atlas": 1,
+    "cell": 7
+  },
+  {
+    "id": 69,
+    "name": "Arpía",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Grecia antigua",
+    "family": "Híbridos",
+    "kind": "Mitología",
+    "alias": "Harpía",
+    "title": "Las alas del viento",
+    "lead": "Seres alados con rasgos humanos asociados a las ráfagas y al castigo.",
+    "story": "En el relato de los argonautas, las arpías atormentan al adivino Fineo hasta que los héroes alados intervienen.",
+    "note": "En español moderno el término se usa también como insulto; aquí se recoge su sentido mitológico.",
+    "sources": [
+      [
+        "Arpía",
+        "https://www.worldhistory.org/trans/es/1-18455/arpia/"
+      ],
+      [
+        "Theoi · Textos clásicos y bestiario griego",
+        "https://www.theoi.com/greek-mythology/bestiary.html"
+      ]
+    ],
+    "more": [
+      62,
+      3
+    ],
+    "atlas": 1,
+    "cell": 8
+  },
+  {
+    "id": 70,
+    "name": "Quimera",
+    "regions": [
+      "Europa",
+      "Asia"
+    ],
+    "origin": "Grecia y Licia",
+    "family": "Híbridos",
+    "kind": "Mitología",
+    "alias": "Chímaira",
+    "title": "Tres animales, un monstruo",
+    "lead": "Monstruo que mezcla león, cabra y serpiente, y al que se atribuye aliento de fuego.",
+    "story": "Belerofonte se enfrenta a la quimera con la ayuda de Pegaso, que le permite combatir desde el aire.",
+    "note": "La palabra quimera llegó a designar una fantasía imposible o una combinación extraña.",
+    "sources": [
+      [
+        "Quimera",
+        "https://ibero.enciclo.es/articulo/quimera"
+      ],
+      [
+        "Theoi · Textos clásicos y bestiario griego",
+        "https://www.theoi.com/greek-mythology/bestiary.html"
+      ]
+    ],
+    "more": [
+      3,
+      61
+    ],
+    "atlas": 1,
+    "cell": 9
+  },
+  {
+    "id": 71,
+    "name": "Pegaso",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Grecia antigua",
+    "family": "Bestias",
+    "kind": "Mitología",
+    "alias": "Pégasos",
+    "title": "El caballo de las nubes",
+    "lead": "Caballo alado nacido, según la tradición, de Medusa tras el encuentro con Perseo.",
+    "story": "Belerofonte lo monta para derrotar a la quimera. Otras historias lo relacionan con el manantial de Hipocrene y la inspiración poética.",
+    "note": "No es un unicornio: sus alas son su atributo distintivo.",
+    "sources": [
+      [
+        "Pegaso",
+        "https://www.worldhistory.org/trans/es/1-11286/pegaso/"
+      ],
+      [
+        "Theoi · Textos clásicos y bestiario griego",
+        "https://www.theoi.com/greek-mythology/bestiary.html"
+      ]
+    ],
+    "more": [
+      60,
+      65
+    ],
+    "atlas": 1,
+    "cell": 10
+  },
+  {
+    "id": 72,
+    "name": "Ninfa",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Grecia antigua",
+    "family": "Espíritus",
+    "kind": "Mitología",
+    "alias": "Náyade · dríade · nereida",
+    "title": "La vida de la naturaleza",
+    "lead": "Las ninfas son figuras femeninas asociadas a determinados lugares naturales, como fuentes, árboles y costas.",
+    "story": "Cada grupo tiene un ámbito propio: las náyades habitan aguas dulces y las dríades se relacionan con los árboles.",
+    "note": "No son una especie uniforme ni equivalen exactamente a las hadas europeas.",
+    "sources": [
+      [
+        "Ninfa",
+        "https://www.worldhistory.org/trans/es/1-493/ninfa/"
+      ],
+      [
+        "Theoi · Textos clásicos y bestiario griego",
+        "https://www.theoi.com/greek-mythology/bestiary.html"
+      ]
+    ],
+    "more": [
+      1,
+      14
+    ],
+    "atlas": 1,
+    "cell": 11
+  },
+  {
+    "id": 73,
+    "name": "Titán",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Grecia antigua",
+    "family": "Divinidades",
+    "kind": "Mitología",
+    "alias": "Titanes",
+    "title": "Antes de los olímpicos",
+    "lead": "Generación divina anterior a los dioses olímpicos; entre sus miembros destacan Crono y Rea.",
+    "story": "La Titanomaquia narra el conflicto entre Zeus y los titanes que acaba con un nuevo orden divino.",
+    "note": "Titán no significa simplemente gigante: es un grupo concreto dentro de la genealogía mítica.",
+    "sources": [
+      [
+        "Titán",
+        "https://www.worldhistory.org/trans/es/1-11786/titan/"
+      ],
+      [
+        "Theoi · Textos clásicos y bestiario griego",
+        "https://www.theoi.com/greek-mythology/bestiary.html"
+      ]
+    ],
+    "more": [
+      62,
+      63
+    ],
+    "atlas": 2,
+    "cell": 0
+  },
+  {
+    "id": 74,
+    "name": "Esfinge griega",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Tebas, Grecia",
+    "family": "Híbridos",
+    "kind": "Mitología",
+    "alias": "Sphinx",
+    "title": "La pregunta imposible",
+    "lead": "Figura con cuerpo de león, rasgos femeninos y alas que pone a prueba a quienes llegan a Tebas.",
+    "story": "Edipo resuelve su enigma sobre las edades de la vida humana y libera a la ciudad de su amenaza.",
+    "note": "Se distingue de la esfinge egipcia de Guiza por sus rasgos y su función narrativa.",
+    "sources": [
+      [
+        "Esfinge",
+        "https://www.worldhistory.org/trans/es/1-764/esfinge/"
+      ],
+      [
+        "Theoi · Textos clásicos y bestiario griego",
+        "https://www.theoi.com/greek-mythology/bestiary.html"
+      ]
+    ],
+    "more": [
+      3,
+      61
+    ],
+    "atlas": 2,
+    "cell": 1
+  },
+  {
+    "id": 75,
+    "name": "Kraken",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Noruega y Atlántico norte",
+    "family": "Bestias",
+    "kind": "Tradición oral",
+    "alias": "Monstruo marino",
+    "title": "Una isla que se mueve",
+    "lead": "En relatos marítimos escandinavos, una criatura de tamaño extraordinario emerge cerca de las embarcaciones.",
+    "story": "Las descripciones históricas varían; la imagen de un pulpo o calamar gigantesco se popularizó con la literatura y la ilustración modernas.",
+    "note": "El calamar gigante real pudo alimentar relatos, pero no demuestra la existencia del kraken legendario.",
+    "sources": [
+      [
+        "A. MORGADO GARCÍA",
+        "https://rodin.uca.es/bitstream/handle/10498/27019/Arturo_Morgado_monstruos_marinos_tradicion_escandinava.pdf?sequence=1#page=22"
+      ]
+    ],
+    "more": [
+      86,
+      9
+    ],
+    "atlas": 2,
+    "cell": 2
+  },
+  {
+    "id": 76,
+    "name": "Fenrir",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Escandinavia",
+    "family": "Bestias",
+    "kind": "Mitología",
+    "alias": "Fenrisúlfr",
+    "title": "El lobo encadenado",
+    "lead": "Lobo de la mitología nórdica, hijo de Loki y Angrboða.",
+    "story": "Los dioses temen su fuerza y consiguen atarlo mediante la ligadura mágica Gleipnir. Su liberación forma parte del relato del Ragnarök.",
+    "note": "Las Eddas son fuentes medievales escritas, no una transcripción directa de todas las creencias vikingas.",
+    "sources": [
+      [
+        "Fenrir - Inicio - Diccionario Tesauro de Historia Antigua y Mitología",
+        "https://www.tesaurohistoriaymitologia.com/es/3372-fenrir"
+      ]
+    ],
+    "more": [
+      60,
+      65
+    ],
+    "atlas": 2,
+    "cell": 3
+  },
+  {
+    "id": 77,
+    "name": "Dullahan",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Irlanda",
+    "family": "Espíritus",
+    "kind": "Tradición oral",
+    "alias": "Gan Ceann",
+    "title": "El jinete sin cabeza",
+    "lead": "Aparecido del folclore irlandés descrito frecuentemente como jinete que lleva su propia cabeza.",
+    "story": "Su aparición se relaciona con presagios de muerte; algunas versiones lo sitúan en un carruaje fantasmal.",
+    "note": "Los detalles del caballo, el carruaje y los objetos que porta cambian de relato en relato.",
+    "sources": [
+      [
+        "Fairy legends and traditions of the south of Ireland /",
+        "https://brittlebooks.library.illinois.edu/brittlebooks_open/Books2011-12/crokth0001faileg/crokth0001faileg.pdf#page=296"
+      ]
+    ],
+    "more": [
+      1,
+      93
+    ],
+    "atlas": 2,
+    "cell": 4
+  },
+  {
+    "id": 78,
+    "name": "Baba Yaga",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Europa oriental",
+    "family": "Magia",
+    "kind": "Tradición oral",
+    "alias": "Baba Iagá",
+    "title": "La casa que camina",
+    "lead": "Anciana poderosa de los cuentos eslavos, famosa por su cabaña apoyada sobre patas de ave.",
+    "story": "Los héroes llegan a su morada en busca de ayuda o son sometidos a pruebas. Puede resultar peligrosa, pero en otros relatos ofrece una solución.",
+    "note": "No se reduce a una bruja malvada; su papel depende del cuento y de quien llama a su puerta.",
+    "sources": [
+      [
+        "Baba Yagá",
+        "https://www.worldhistory.org/trans/es/1-20021/baba-yaga/"
+      ]
+    ],
+    "more": [
+      15,
+      92
+    ],
+    "atlas": 2,
+    "cell": 5
+  },
+  {
+    "id": 79,
+    "name": "Valquiria",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Escandinavia",
+    "family": "Guardianes",
+    "kind": "Mitología",
+    "alias": "Valkyrja",
+    "title": "Las elegidas del combate",
+    "lead": "Figuras sobrenaturales vinculadas a Odín y a la elección de guerreros muertos.",
+    "story": "En poemas y relatos nórdicos algunas valquirias participan en la suerte de los héroes y aparecen como personajes con voluntad propia.",
+    "note": "No todas las representaciones antiguas las describen con armaduras aladas.",
+    "sources": [
+      [
+        "Valkiria",
+        "https://www.worldhistory.org/trans/es/1-20057/valkiria/%26gsessionid%3DR7bZPTpL2ihqniKPDg3ON-B5vyiPruhxcEjNkPPKxIxz_qRxNTn5Dg/"
+      ]
+    ],
+    "more": [
+      63,
+      76
+    ],
+    "atlas": 2,
+    "cell": 6
+  },
+  {
+    "id": 80,
+    "name": "Jörmungandr",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Escandinavia",
+    "family": "Serpientes",
+    "kind": "Mitología",
+    "alias": "Serpiente de Midgard",
+    "title": "El círculo del océano",
+    "lead": "Serpiente gigantesca arrojada al mar que rodea el mundo de los humanos en el relato nórdico.",
+    "story": "Thor se encuentra con ella en una famosa expedición de pesca. Ambos vuelven a enfrentarse en el Ragnarök.",
+    "note": "Su posición alrededor del mundo expresa una frontera cósmica, no un animal marino documentado.",
+    "sources": [
+      [
+        "Jörmungandr",
+        "https://www.worldhistory.org/trans/es/1-20031/jormungandr/%26gsessionid%3DUJruISBvjeMaZVfBILHWXHpy2Mu_3KUK_oZ0ZOfE-8CioWJmfrzKvg/"
+      ]
+    ],
+    "more": [
+      76,
+      79
+    ],
+    "atlas": 2,
+    "cell": 7
+  },
+  {
+    "id": 81,
+    "name": "Draugr",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Islandia y Escandinavia",
+    "family": "No muertos",
+    "kind": "Tradición oral",
+    "alias": "Draugur",
+    "title": "El muerto que permanece",
+    "lead": "Muerto inquieto de las sagas nórdicas, con cuerpo físico y una fuerza extraordinaria.",
+    "story": "Puede guardar una tumba, un tesoro o regresar para perturbar a quienes viven cerca de sus antiguas posesiones.",
+    "note": "Es diferente del vampiro moderno: muchas sagas resaltan su materialidad y el vínculo con un lugar.",
+    "sources": [
+      [
+        "Northern mythology : comprising the principal popular traditions and superstitions of Scandinavia, N",
+        "https://www.labiblioteca.mx/llyfrgell/1413.pdf#page=137"
+      ]
+    ],
+    "more": [
+      88,
+      134
+    ],
+    "atlas": 2,
+    "cell": 8
+  },
+  {
+    "id": 82,
+    "name": "Elfo",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Europa germánica",
+    "family": "Pueblo feérico",
+    "kind": "Tradición oral",
+    "alias": "Álfr · elf",
+    "title": "Los habitantes invisibles",
+    "lead": "Los elfos tienen raíces en tradiciones germánicas y nórdicas, con apariencias y funciones cambiantes.",
+    "story": "En algunas historias se asocian a poderes sobrenaturales, belleza o enfermedades; en otras conviven con seres humanos.",
+    "note": "Los elfos altos de la fantasía moderna son reinterpretaciones de un conjunto mucho más heterogéneo.",
+    "sources": [
+      [
+        "Elfo - Enciclopedia - Treccani",
+        "https://www.treccani.it/enciclopedia/elfo/"
+      ]
+    ],
+    "more": [
+      5,
+      13
+    ],
+    "atlas": 2,
+    "cell": 9
+  },
+  {
+    "id": 83,
+    "name": "Enano",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Escandinavia y Europa germánica",
+    "family": "Humanoides",
+    "kind": "Mitología",
+    "alias": "Dvergr",
+    "title": "Los artesanos bajo tierra",
+    "lead": "Seres nórdicos y germánicos relacionados con rocas, metales y trabajos de gran habilidad.",
+    "story": "En relatos mitológicos fabrican objetos extraordinarios para los dioses, como armas y joyas.",
+    "note": "La imagen de una sociedad de mineros barbados procede en gran parte de reelaboraciones modernas.",
+    "sources": [
+      [
+        "Elfos y enanos en la mitología nórdica",
+        "https://www.worldhistory.org/trans/es/2-1695/elfos-y-enanos-en-la-mitologia-nordica/"
+      ]
+    ],
+    "more": [
+      68,
+      20
+    ],
+    "atlas": 2,
+    "cell": 10
+  },
+  {
+    "id": 84,
+    "name": "Leprechaun",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Irlanda",
+    "family": "Pueblo feérico",
+    "kind": "Tradición oral",
+    "alias": "Leipreachán",
+    "title": "El zapatero escurridizo",
+    "lead": "Duende irlandés solitario asociado en muchos cuentos al oficio de zapatero y a un tesoro escondido.",
+    "story": "Quien intenta atraparlo debe lidiar con su ingenio, pues suele encontrar el modo de escapar.",
+    "note": "El traje verde y la olla al final del arcoíris pertenecen sobre todo a su imagen popular moderna.",
+    "sources": [
+      [
+        "Leprechaun",
+        "https://www.worldhistory.org/trans/es/1-19406/leprechaun/"
+      ]
+    ],
+    "more": [
+      5,
+      13
+    ],
+    "atlas": 2,
+    "cell": 11
+  },
+  {
+    "id": 85,
+    "name": "Kobold",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Alemania",
+    "family": "Pueblo feérico",
+    "kind": "Tradición oral",
+    "alias": "Kobold doméstico y minero",
+    "title": "El vecino de las galerías",
+    "lead": "Espíritus del folclore germánico que pueden habitar casas, minas o embarcaciones.",
+    "story": "Algunos prestan ayuda cuando reciben buen trato, mientras que otros esconden herramientas o provocan molestias.",
+    "note": "La criatura reptiliana de muchos juegos es una reinvención moderna, no la descripción tradicional.",
+    "sources": [
+      [
+        "Ergebnisse für „Kobold“ / ZDL − Zentrum für digitale Lexikographie der deutschen Sprache",
+        "https://www.zdl.org/?q=Kobold"
+      ]
+    ],
+    "more": [
+      5,
+      13
+    ],
+    "atlas": 3,
+    "cell": 0
+  },
+  {
+    "id": 86,
+    "name": "Basilisco",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Europa",
+    "family": "Bestias",
+    "kind": "Tradición oral",
+    "alias": "Basiliscus",
+    "title": "El pequeño rey venenoso",
+    "lead": "Criatura reptiliana de los bestiarios clásicos y medievales, dotada de un poder mortal sobre cuanto la rodea.",
+    "story": "Los autores medievales incorporaron versiones con rasgos de gallo, serpiente y otros animales.",
+    "note": "La comadreja aparece como adversaria tradicional en varios bestiarios; estas historias no son zoología.",
+    "sources": [
+      [
+        "basilisco, a | Diccionario histórico de la lengua española",
+        "https://temporalraeweb.rae.es/dhle/basilisco"
+      ]
+    ],
+    "more": [
+      75,
+      9
+    ],
+    "atlas": 3,
+    "cell": 1
+  },
+  {
+    "id": 87,
+    "name": "Wyvern",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Europa occidental",
+    "family": "Dragones",
+    "kind": "Literatura",
+    "alias": "Guiverno",
+    "title": "El dragón de dos patas",
+    "lead": "Dragón alado que en la heráldica británica suele diferenciarse del dragón de cuatro patas.",
+    "story": "Sus figuras decoran escudos, estandartes y manuscritos; la fantasía moderna consolidó muchas clasificaciones de dragones.",
+    "note": "La distinción por número de patas no es universal en todas las tradiciones europeas.",
+    "sources": [
+      [
+        "Géographie mythique : la délimitation d'un territoire par le vol d'un animal fantastique, la Vouivre",
+        "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers16-08/010041931.pdf#page=17"
+      ]
+    ],
+    "more": [
+      6,
+      96
+    ],
+    "atlas": 3,
+    "cell": 2
+  },
+  {
+    "id": 88,
+    "name": "Vampiro",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Europa oriental y balcánica",
+    "family": "No muertos",
+    "kind": "Tradición oral",
+    "alias": "Vampir · upir",
+    "title": "El regreso de la tumba",
+    "lead": "Ser sobrenatural asociado al retorno de los muertos y al perjuicio de los vivos.",
+    "story": "En los siglos XVIII y XIX los relatos balcánicos circularon ampliamente en Europa y se mezclaron con literatura gótica.",
+    "note": "El aristócrata elegante de muchas películas es una versión literaria, no el único vampiro del folclore.",
+    "sources": [
+      [
+        "Vampire Country: Borders of Culture and Power in Central Europe (Chapter 1) - Metamorphoses of the V",
+        "https://www.cambridge.org/core/books/abs/metamorphoses-of-the-vampire-in-literature-and-film/vampire-country-borders-of-culture-and-power-in-central-europe/448526EC12F36C6B627FD63205F4428C"
+      ]
+    ],
+    "more": [
+      81,
+      134
+    ],
+    "atlas": 3,
+    "cell": 3
+  },
+  {
+    "id": 89,
+    "name": "Hombre lobo",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Europa",
+    "family": "Cambiaformas",
+    "kind": "Tradición oral",
+    "alias": "Licántropo",
+    "title": "El hombre bajo la piel del lobo",
+    "lead": "Persona transformada en lobo o criatura que combina rasgos humanos y lupinos.",
+    "story": "Las versiones europeas atribuyen el cambio a maldiciones, objetos mágicos o poderes propios.",
+    "note": "La luna llena y la plata son motivos muy populares en el cine, pero no reglas universales de las leyendas antiguas.",
+    "sources": [
+      [
+        "LA SOMBRA DEL LOBO | Biblioteca Virtual Miguel de Cervantes",
+        "https://www.cervantesvirtual.com/obra-visor/la-sombra-del-lobo/html/"
+      ]
+    ],
+    "more": [
+      58,
+      59
+    ],
+    "atlas": 3,
+    "cell": 4
+  },
+  {
+    "id": 90,
+    "name": "Gólem",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Tradición judía de Europa central",
+    "family": "Guardianes",
+    "kind": "Tradición oral",
+    "alias": "Golem de Praga",
+    "title": "La figura de barro",
+    "lead": "En relatos judíos, una figura moldeada con materia inerte recibe vida mediante conocimiento sagrado.",
+    "story": "La leyenda de Praga vincula al gólem con el rabino Loew y la protección de la comunidad.",
+    "note": "Es una tradición religiosa y literaria con distintas versiones, no un robot premoderno literal.",
+    "sources": [
+      [
+        "¿Qué o quién es el Gólem judío? - Centro de Documentación e Investigación Judío de México",
+        "https://cdijum.mx/el-golem-judio/"
+      ]
+    ],
+    "more": [
+      92,
+      95
+    ],
+    "atlas": 3,
+    "cell": 5
+  },
+  {
+    "id": 91,
+    "name": "Krampus",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Regiones alpinas",
+    "family": "Humanoides",
+    "kind": "Tradición oral",
+    "alias": "Krampen",
+    "title": "El compañero de invierno",
+    "lead": "Figura cornuda y peluda del folclore festivo alpino asociada a San Nicolás.",
+    "story": "En celebraciones modernas, personas disfrazadas de Krampus recorren las calles como parte de las fiestas de principios de diciembre.",
+    "note": "Las costumbres actuales combinan tradiciones locales, máscaras y entretenimiento contemporáneo.",
+    "sources": [
+      [
+        "MRest_GSeiser_FIN.indd",
+        "https://pure.mpg.de/rest/items/item_3030665_2/component/file_3030666/content#page=12"
+      ]
+    ],
+    "more": [
+      105,
+      20
+    ],
+    "atlas": 3,
+    "cell": 6
+  },
+  {
+    "id": 92,
+    "name": "Leshy",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Europa oriental",
+    "family": "Guardianes",
+    "kind": "Tradición oral",
+    "alias": "Leshii",
+    "title": "El señor de los árboles",
+    "lead": "Espíritu guardián de los bosques en el folclore eslavo, capaz de cambiar de tamaño o apariencia.",
+    "story": "Las historias explican cómo los viajeros se desorientan al entrar en su territorio o cómo negocian con él.",
+    "note": "No siempre es hostil: también puede proteger animales y el equilibrio del bosque.",
+    "sources": [
+      [
+        "Slavic Studies · Leshy",
+        "https://www.slavicstudies.com/mythical/leshy"
+      ]
+    ],
+    "more": [
+      90,
+      95
+    ],
+    "atlas": 3,
+    "cell": 7
+  },
+  {
+    "id": 93,
+    "name": "Santa Compaña",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Galicia y noroeste ibérico",
+    "family": "Espíritus",
+    "kind": "Tradición oral",
+    "alias": "Güestia · procesión de ánimas",
+    "title": "Las luces en el camino",
+    "lead": "Procesión nocturna de ánimas que recorre caminos y parroquias en relatos gallegos.",
+    "story": "Su encuentro se vincula con presagios, promesas y la relación de los vivos con sus difuntos; algunas variantes incluyen a una persona viva que encabeza la marcha.",
+    "note": "No existe una versión única y se conocen figuras similares en otras regiones ibéricas.",
+    "sources": [
+      [
+        "Biblioteca Virtual Miguel de Cervantes · La Santa Compaña",
+        "https://www.cervantesvirtual.com/portales/universidad_de_murcia/obra-visor/la-santa-compana-en-el-no-de-la-peninsula-iberica-y-en-otros-paises-celticos-como-irlanda-escocia-y-gales/html/"
+      ]
+    ],
+    "more": [
+      1,
+      77
+    ],
+    "atlas": 3,
+    "cell": 8
+  },
+  {
+    "id": 94,
+    "name": "Xana",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Asturias, España",
+    "family": "Pueblo feérico",
+    "kind": "Tradición oral",
+    "alias": "Xanas",
+    "title": "El agua de San Juan",
+    "lead": "Figura femenina sobrenatural asociada a fuentes, cuevas y lugares escondidos.",
+    "story": "En algunos cuentos aparece durante la mañana de San Juan, guarda riquezas o concede favores a quien logra desencantarla.",
+    "note": "Hay relatos de xanas benevolentes y otros en los que resultan peligrosas.",
+    "sources": [
+      [
+        "La caracterización de las xanas en la mitología asturiana y su presencia en la literatura",
+        "https://revistas.fhycs.unju.edu.ar/jornaler%40s/index.php/jornaleros/article/view/129"
+      ],
+      [
+        "Ayuntamiento de Ribadesella · Tradiciones y mitologías",
+        "https://www.ayto-ribadesella.es/ast/tradiciones-mitologias-y-creencias-antiguas"
+      ]
+    ],
+    "more": [
+      5,
+      13
+    ],
+    "atlas": 3,
+    "cell": 9
+  },
+  {
+    "id": 95,
+    "name": "Basajaun",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "País Vasco y Navarra",
+    "family": "Guardianes",
+    "kind": "Tradición oral",
+    "alias": "Señor del bosque",
+    "title": "El pastor de los montes",
+    "lead": "Ser grande y cubierto de pelo, vinculado a montañas y bosques vascos.",
+    "story": "En el valle de Baztan se cuenta que avisa de tormentas y protege rebaños frente a los lobos.",
+    "note": "Otras versiones hablan del aprendizaje de técnicas humanas gracias a seres del bosque.",
+    "sources": [
+      [
+        "Basajaun, personaje mitológico | www.navarchivo.com",
+        "https://navarchivo.com/es/node/59901"
+      ]
+    ],
+    "more": [
+      90,
+      92
+    ],
+    "atlas": 3,
+    "cell": 10
+  },
+  {
+    "id": 96,
+    "name": "Cuélebre",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Asturias y Cantabria",
+    "family": "Dragones",
+    "kind": "Tradición oral",
+    "alias": "Cúlebre",
+    "title": "El custodio de la cueva",
+    "lead": "Serpiente o dragón de piel escamosa que guarda tesoros, manantiales o seres encantados.",
+    "story": "Los cuentos incluyen encuentros de vecinos y héroes con esta criatura en parajes concretos.",
+    "note": "Sus características cambian entre localidades y recopilaciones del norte peninsular.",
+    "sources": [
+      [
+        "Fundación Joaquín Díaz - Revista de Folklore",
+        "https://www.funjdiaz.net/folklore/07ficha.php?ID=4492"
+      ],
+      [
+        "Ayuntamiento de Ribadesella · Tradiciones y mitologías",
+        "https://www.ayto-ribadesella.es/ast/tradiciones-mitologias-y-creencias-antiguas"
+      ]
+    ],
+    "more": [
+      106,
+      6
+    ],
+    "atlas": 3,
+    "cell": 11
+  },
+  {
+    "id": 97,
+    "name": "Anjana",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Cantabria, España",
+    "family": "Pueblo feérico",
+    "kind": "Tradición oral",
+    "alias": "Hada montañesa",
+    "title": "La ayuda que llega del monte",
+    "lead": "Figura femenina de la mitología cántabra, comúnmente asociada a la bondad y la protección.",
+    "story": "En los relatos auxilia a personas necesitadas o se enfrenta a la fuerza despiadada de los gigantes.",
+    "note": "Forma parte de un conjunto de tradiciones montañesas con muchos personajes de bosque.",
+    "sources": [
+      [
+        "Situaciones",
+        "https://www.educantabria.es/documents/d/educantabria/la-anjana-y-el-ojancano-mitos-y-leyendas-de-manuel-llano-educacion-secundaria-pdf#page=18"
+      ],
+      [
+        "Estudio de mitología cántabra · Universidad Pontificia de Salamanca",
+        "https://summa.upsa.es/high.raw?id=0000037253&name=00000001.original.pdf#page=3"
+      ]
+    ],
+    "more": [
+      5,
+      13
+    ],
+    "atlas": 4,
+    "cell": 0
+  },
+  {
+    "id": 98,
+    "name": "Ojáncano",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Cantabria, España",
+    "family": "Gigantes",
+    "kind": "Tradición oral",
+    "alias": "Ojáncanu",
+    "title": "El gigante del único ojo",
+    "lead": "Gigante temible de la tradición cántabra, a menudo con un solo ojo y aspecto desmesurado.",
+    "story": "Representa peligros del monte y aparece como contraste frente a figuras protectoras como la Anjana.",
+    "note": "Su apariencia no debe identificarse sin más con el cíclope griego.",
+    "sources": [
+      [
+        "Situaciones",
+        "https://www.educantabria.es/documents/d/educantabria/la-anjana-y-el-ojancano-mitos-y-leyendas-de-manuel-llano-educacion-secundaria-pdf#page=18"
+      ],
+      [
+        "Estudio de mitología cántabra · Universidad Pontificia de Salamanca",
+        "https://summa.upsa.es/high.raw?id=0000037253&name=00000001.original.pdf#page=3"
+      ]
+    ],
+    "more": [
+      17,
+      144
+    ],
+    "atlas": 4,
+    "cell": 1
+  },
+  {
+    "id": 99,
+    "name": "Moura",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Galicia y Portugal",
+    "family": "Pueblo feérico",
+    "kind": "Tradición oral",
+    "alias": "Moura encantada",
+    "title": "La guardiana de las ruinas",
+    "lead": "Mujeres sobrenaturales de leyendas ibéricas asociadas a cuevas, fuentes, castros y monumentos antiguos.",
+    "story": "Los relatos suelen presentar tesoros ocultos y condiciones que deben cumplirse para romper un encantamiento.",
+    "note": "El nombre pertenece a tradiciones complejas y no describe necesariamente a una persona histórica de una religión concreta.",
+    "sources": [
+      [
+        "O país da moura. Ab Origine",
+        "https://www.lingua.gal/o-galego/promovelo/recursos/_/contido_530/pais-moura-origine"
+      ]
+    ],
+    "more": [
+      5,
+      13
+    ],
+    "atlas": 4,
+    "cell": 2
+  },
+  {
+    "id": 100,
+    "name": "Lamiña",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "País Vasco y Navarra",
+    "family": "Pueblo feérico",
+    "kind": "Tradición oral",
+    "alias": "Lamia · lamiak",
+    "title": "El peine de oro",
+    "lead": "Figura femenina que habita junto al agua, reconocible en muchos relatos por sus pies o su cola de animal.",
+    "story": "Puede peinarse junto a una fuente, ayudar a construir o reclamar un objeto perdido.",
+    "note": "Las versiones de Baztan la describen también con cola de salmón; no todas comparten la misma forma.",
+    "sources": [
+      [
+        "JOSE MIGUEL DE BARANDIARAN - OBRAS COMPLETAS",
+        "https://www.ehu.eus/documents/d/jose-migel-barandiaran-katedra/270_1960_barandiaran_mitologia-vasca-pdf#page=13"
+      ]
+    ],
+    "more": [
+      5,
+      13
+    ],
+    "atlas": 4,
+    "cell": 3
+  },
+  {
+    "id": 101,
+    "name": "Mari",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "País Vasco",
+    "family": "Divinidades",
+    "kind": "Tradición oral",
+    "alias": "Dama de Anboto",
+    "title": "La señora de las montañas",
+    "lead": "Figura central de numerosos relatos vascos, asociada a cuevas, montañas y fenómenos atmosféricos.",
+    "story": "Se la vincula con lugares como Anboto y con relatos sobre la justicia, las promesas y la conducta humana.",
+    "note": "Las interpretaciones sobre su antigüedad y condición religiosa no son uniformes.",
+    "sources": [
+      [
+        "JOSE MIGUEL DE BARANDIARAN · OBRAS COMPLETAS",
+        "https://www.ehu.eus/documents/d/jose-migel-barandiaran-katedra/270_1960_barandiaran_mitologia-vasca-pdf#page=15"
+      ]
+    ],
+    "more": [
+      73,
+      23
+    ],
+    "atlas": 4,
+    "cell": 4
+  },
+  {
+    "id": 102,
+    "name": "Nuberu",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Asturias, España",
+    "family": "Espíritus",
+    "kind": "Tradición oral",
+    "alias": "Ñuberu",
+    "title": "El dueño de la tormenta",
+    "lead": "Ser de la mitología asturiana al que se atribuye poder sobre nubes, granizo y tormentas.",
+    "story": "Los relatos presentan a comunidades agrícolas que intentan evitar los daños de la lluvia o el pedrisco.",
+    "note": "Su figura expresa la incertidumbre de la cosecha y del clima.",
+    "sources": [
+      [
+        "Nuberu - Enciclopedia de Oviedo",
+        "https://el.tesorodeoviedo.es/index.php?title=Nuberu"
+      ],
+      [
+        "Ayuntamiento de Ribadesella · Tradiciones y mitologías",
+        "https://www.ayto-ribadesella.es/ast/tradiciones-mitologias-y-creencias-antiguas"
+      ]
+    ],
+    "more": [
+      1,
+      77
+    ],
+    "atlas": 4,
+    "cell": 5
+  },
+  {
+    "id": 103,
+    "name": "Busgosu",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Asturias, España",
+    "family": "Guardianes",
+    "kind": "Tradición oral",
+    "alias": "Busgosu del monte",
+    "title": "El vigilante del bosque",
+    "lead": "Espíritu asturiano relacionado con bosques y animales, descrito en algunas recopilaciones con rasgos de sátiro.",
+    "story": "Puede ayudar a quien se pierde o castigar a quien perjudica el entorno natural.",
+    "note": "El parecido con faunos clásicos no demuestra un origen idéntico.",
+    "sources": [
+      [
+        "Ayuntamiento de Ribadesella · Tradiciones y mitologías",
+        "https://www.ayto-ribadesella.es/ast/tradiciones-mitologias-y-creencias-antiguas"
+      ]
+    ],
+    "more": [
+      90,
+      92
+    ],
+    "atlas": 4,
+    "cell": 6
+  },
+  {
+    "id": 104,
+    "name": "El coco",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "España y mundo hispano",
+    "family": "Espíritus",
+    "kind": "Tradición oral",
+    "alias": "Cucuy · cuco",
+    "title": "El miedo sin rostro",
+    "lead": "Personaje que aparece en advertencias infantiles y canciones de cuna, sin aspecto fijo.",
+    "story": "Su presencia imaginada en rincones oscuros y momentos de desobediencia depende de lo que cuenta cada familia.",
+    "note": "No es una criatura con anatomía única; funciona más como personificación de un miedo.",
+    "sources": [
+      [
+        "Aún viene el coco. Origen, pervivencia y transformación de un clásico del miedo infantil",
+        "https://www.atheneadigital.net/article/view/v18-n2-delcampo-ruiz"
+      ]
+    ],
+    "more": [
+      1,
+      77
+    ],
+    "atlas": 4,
+    "cell": 7
+  },
+  {
+    "id": 105,
+    "name": "El hombre del saco",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "España y mundo hispano",
+    "family": "Humanoides",
+    "kind": "Tradición oral",
+    "alias": "Asustaniños",
+    "title": "El desconocido que ronda",
+    "lead": "Personaje de cuentos y advertencias infantiles representado como un desconocido que lleva un saco.",
+    "story": "Se utilizaba para imponer límites y prevenir que los niños se alejaran de lugares considerados seguros.",
+    "note": "Debe distinguirse de personas reales y de historias criminales: aquí se trata de la figura folclórica.",
+    "sources": [
+      [
+        "Los \"asustaniños\": el hombre del saco y otros personajes terroríficos del folclore español e interna",
+        "https://efe.com/cultura/2023-08-19/asustaninos-hombre-del-saco-personajes-terrorificos-folclore/"
+      ]
+    ],
+    "more": [
+      91,
+      20
+    ],
+    "atlas": 4,
+    "cell": 8
+  },
+  {
+    "id": 106,
+    "name": "Tarasca",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Provenza y tradición festiva ibérica",
+    "family": "Dragones",
+    "kind": "Tradición oral",
+    "alias": "Tarasque",
+    "title": "El monstruo de las procesiones",
+    "lead": "Monstruo legendario de Tarascón asociado a la historia de santa Marta.",
+    "story": "Su imagen se incorporó a festejos del Corpus Christi en varias localidades españolas, donde adopta formas variadas.",
+    "note": "La tarasca procesional es una figura ceremonial y festiva, no un animal de una única descripción.",
+    "sources": [
+      [
+        "La Tarasca y los cabezudos | Ayuntamiento de Granada",
+        "https://turismo.granada.org/es/tarasca-y-cabezudos"
+      ]
+    ],
+    "more": [
+      96,
+      6
+    ],
+    "atlas": 4,
+    "cell": 9
+  },
+  {
+    "id": 107,
+    "name": "Yuki-onna",
+    "regions": [
+      "Asia"
+    ],
+    "origin": "Japón",
+    "family": "Espíritus",
+    "kind": "Tradición oral",
+    "alias": "雪女 · mujer de nieve",
+    "title": "La mujer de la nevada",
+    "lead": "Aparición femenina asociada al frío, las nevadas y los viajeros perdidos.",
+    "story": "En algunos cuentos resulta mortal; en otros se enamora o perdona a quien encuentra y guarda un secreto.",
+    "note": "Las narraciones regionales difieren en su comportamiento y origen.",
+    "sources": [
+      [
+        "Yuki onna: De mito popular a fenmeno de masas juvenil en Japn.",
+        "https://cdsa.aacademica.org/000-019/120.pdf#page=2"
+      ]
+    ],
+    "more": [
+      11,
+      116
+    ],
+    "atlas": 4,
+    "cell": 10
+  },
+  {
+    "id": 108,
+    "name": "Jorōgumo",
+    "regions": [
+      "Asia"
+    ],
+    "origin": "Japón",
+    "family": "Cambiaformas",
+    "kind": "Tradición oral",
+    "alias": "絡新婦",
+    "title": "La araña que toma forma",
+    "lead": "Yōkai asociado a una araña sobrenatural capaz de adoptar apariencia humana.",
+    "story": "Las historias suelen jugar con el engaño y con encuentros en lugares apartados o próximos al agua.",
+    "note": "La versión visual puede variar entre araña, mujer y formas híbridas.",
+    "sources": [
+      [
+        "Mitología y folclor japonés – Jorōgumo | Conoce Japón",
+        "https://conoce-japon.com/cultura-popular-2/mitologia-y-folclor-japones-jorogumo/"
+      ]
+    ],
+    "more": [
+      2,
+      111
+    ],
+    "atlas": 4,
+    "cell": 11
+  },
+  {
+    "id": 109,
+    "name": "Djinn",
+    "regions": [
+      "Asia"
+    ],
+    "origin": "Arabia y mundo islámico",
+    "family": "Espíritus",
+    "kind": "Tradición viva",
+    "alias": "Jinn · genio",
+    "title": "Los seres que no vemos",
+    "lead": "En tradiciones islámicas, los jinn son seres distintos de humanos y ángeles, dotados de voluntad.",
+    "story": "El folclore y la literatura añaden relatos de encuentros, pactos y lugares habitados por ellos.",
+    "note": "No todos son malignos ni conceden deseos; el genio de lámpara es un motivo literario particular.",
+    "sources": [
+      [
+        "Spirits and Demons in Arabia | Journal of the Royal Asiatic Society | Cambridge Core",
+        "https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/abs/spirits-and-demons-in-arabia/A5EF292FF8A70E128F890141EF42E0E7"
+      ]
+    ],
+    "more": [
+      118,
+      140
+    ],
+    "atlas": 5,
+    "cell": 0
+  },
+  {
+    "id": 110,
+    "name": "Rakshasa",
+    "regions": [
+      "Asia"
+    ],
+    "origin": "India y Asia meridional",
+    "family": "Humanoides",
+    "kind": "Tradición viva",
+    "alias": "Rākṣasa",
+    "title": "El poder de cambiar de forma",
+    "lead": "Seres de relatos religiosos y épicos del sur de Asia, con poderes sobrenaturales y apariencias variables.",
+    "story": "En el Ramayana, Rávana es un célebre rey rakshasa; otras figuras cumplen papeles distintos.",
+    "note": "No se deben confundir todos los rakshasas con una categoría moral simple.",
+    "sources": [
+      [
+        "Vyasa Mahabharata · Rakshasas",
+        "https://www.vyasaonline.com/encyclopedia/rakshasas/"
+      ]
+    ],
+    "more": [
+      20,
+      54
+    ],
+    "atlas": 5,
+    "cell": 1
+  },
+  {
+    "id": 111,
+    "name": "Bakeneko",
+    "regions": [
+      "Asia"
+    ],
+    "origin": "Japón",
+    "family": "Cambiaformas",
+    "kind": "Tradición oral",
+    "alias": "化け猫",
+    "title": "El gato que se transforma",
+    "lead": "Gato sobrenatural del folclore japonés capaz de adquirir poderes y formas inesperadas.",
+    "story": "Los relatos cuentan experiencias domésticas extrañas, cambios de apariencia y gatos que imitan a seres humanos.",
+    "note": "El bakeneko no es necesariamente idéntico al nekomata, aunque las tradiciones se solapan.",
+    "sources": [
+      [
+        "Bakeneko o la leyenda del gato monstruo | Japan Experience",
+        "https://www.japan-experience.com/es/preparar-viaje/saber-mas/entender-a-japon/el-bakeneko-la-leyenda-del-gato-monstruo"
+      ]
+    ],
+    "more": [
+      2,
+      108
+    ],
+    "atlas": 5,
+    "cell": 2
+  },
+  {
+    "id": 112,
+    "name": "Nekomata",
+    "regions": [
+      "Asia"
+    ],
+    "origin": "Japón",
+    "family": "Cambiaformas",
+    "kind": "Tradición oral",
+    "alias": "猫又",
+    "title": "Las dos colas",
+    "lead": "Gato sobrenatural que suele reconocerse por una cola dividida o doble.",
+    "story": "Puede aparecer como criatura de montaña o como gato doméstico que alcanza una edad extraordinaria.",
+    "note": "Las imágenes modernas fijan rasgos que son más variables en relatos antiguos.",
+    "sources": [
+      [
+        "Enciclopedia de yokai tradicionales - Espíritus del Japón antiguo – Página 13 | YOKAI.JP",
+        "https://yokai.jp/es/yokai/traditional/page/13"
+      ]
+    ],
+    "more": [
+      2,
+      108
+    ],
+    "atlas": 5,
+    "cell": 3
+  },
+  {
+    "id": 113,
+    "name": "Rokurokubi",
+    "regions": [
+      "Asia"
+    ],
+    "origin": "Japón",
+    "family": "Cambiaformas",
+    "kind": "Tradición oral",
+    "alias": "轆轤首",
+    "title": "El cuello de la noche",
+    "lead": "Yōkai de aspecto humano cuyo cuello puede alargarse sobrenaturalmente.",
+    "story": "Algunas narraciones presentan a mujeres aparentemente corrientes que adquieren esa forma durante la noche.",
+    "note": "Se distingue a veces del nukekubi, cuya cabeza se separa del cuerpo.",
+    "sources": [
+      [
+        "‘Rokurokubi’: cuellos largos y cabezas voladoras | Nippon.com",
+        "https://www.nippon.com/es/guide-to-japan/cs00042/"
+      ]
+    ],
+    "more": [
+      2,
+      108
+    ],
+    "atlas": 5,
+    "cell": 4
+  },
+  {
+    "id": 114,
+    "name": "Tanuki",
+    "regions": [
+      "Asia"
+    ],
+    "origin": "Japón",
+    "family": "Cambiaformas",
+    "kind": "Tradición oral",
+    "alias": "Bakedanuki",
+    "title": "El bromista del camino",
+    "lead": "El tanuki real es un perro mapache; los relatos atribuyen poderes de transformación a ciertos ejemplares sobrenaturales.",
+    "story": "En numerosas historias engaña, imita objetos o personas y causa situaciones cómicas.",
+    "note": "Las estatuas comerciales de tanuki popularizan una iconografía moderna específica.",
+    "sources": [
+      [
+        "The Badger in Japanese Folklore",
+        "https://asianethnology.org/downloads/ae/pdf/a287.pdf#page=1"
+      ]
+    ],
+    "more": [
+      2,
+      108
+    ],
+    "atlas": 5,
+    "cell": 5
+  },
+  {
+    "id": 115,
+    "name": "Baku",
+    "regions": [
+      "Asia"
+    ],
+    "origin": "Japón",
+    "family": "Guardianes",
+    "kind": "Tradición oral",
+    "alias": "獏",
+    "title": "El devorador de sueños",
+    "lead": "Criatura protectora a la que se atribuye la capacidad de devorar pesadillas.",
+    "story": "Su apariencia compuesta de varios animales se difundió en el arte japonés a partir de tradiciones previas de Asia oriental.",
+    "note": "Se le invoca en relatos y costumbres como ayuda frente a malos sueños, no como explicación médica.",
+    "sources": [
+      [
+        "Hideyoshi’s Pillow in the Shape of a Baku",
+        "https://www.mlit.go.jp/kankocho/content/001473846.pdf#page=1033"
+      ]
+    ],
+    "more": [
+      2,
+      11
+    ],
+    "atlas": 5,
+    "cell": 6
+  },
+  {
+    "id": 116,
+    "name": "Pontianak",
+    "regions": [
+      "Asia"
+    ],
+    "origin": "Malasia e Indonesia",
+    "family": "Espíritus",
+    "kind": "Tradición oral",
+    "alias": "Kuntilanak",
+    "title": "El llanto entre los árboles",
+    "lead": "Aparecido femenino del folclore malayo e indonesio, asociado en varias narraciones a la muerte durante el embarazo o parto.",
+    "story": "Se relaciona con lugares apartados, sonidos nocturnos y apariciones femeninas cuya naturaleza no es evidente.",
+    "note": "Hay variantes regionales y diferencias entre términos; el cine ha popularizado imágenes particulares.",
+    "sources": [
+      [
+        "Institut für Asien- und Afrikawissenschaften",
+        "https://www.iaaw.hu-berlin.de/de/region/suedostasien/aktuelles-1/publikationen/working-papers/soa-wp-51-tod-im-kulturvergleich_sa_soa-baumann-hoffmann-wilger-hrsg..pdf#page=73"
+      ]
+    ],
+    "more": [
+      11,
+      107
+    ],
+    "atlas": 5,
+    "cell": 7
+  },
+  {
+    "id": 117,
+    "name": "Aswang",
+    "regions": [
+      "Asia"
+    ],
+    "origin": "Filipinas",
+    "family": "Cambiaformas",
+    "kind": "Tradición oral",
+    "alias": "Asuwang",
+    "title": "La forma desconocida",
+    "lead": "Término filipino que reúne diversas criaturas nocturnas y cambiaformas, con variantes regionales.",
+    "story": "Los relatos reflejan temores comunitarios y presentan seres capaces de ocultar su identidad.",
+    "note": "No designa una única especie y no debe usarse para estigmatizar a personas o comunidades reales.",
+    "sources": [
+      [
+        "Aswáng – CulturEd: Philippine Cultural Education Online",
+        "https://philippineculturaleducation.com.ph/aswang/"
+      ]
+    ],
+    "more": [
+      2,
+      108
+    ],
+    "atlas": 5,
+    "cell": 8
+  },
+  {
+    "id": 118,
+    "name": "Ifrit",
+    "regions": [
+      "Asia"
+    ],
+    "origin": "Arabia y mundo islámico",
+    "family": "Espíritus",
+    "kind": "Tradición viva",
+    "alias": "ʿIfrīt · efreet",
+    "title": "El poder del fuego",
+    "lead": "Figura sobrenatural relacionada con los jinn en tradiciones árabes e islámicas.",
+    "story": "En literatura y folclore se presenta a menudo como un ser poderoso; las historias posteriores desarrollaron numerosas imágenes de espíritus de fuego.",
+    "note": "Efreet es una variante de transliteración, no una segunda criatura distinta.",
+    "sources": [
+      [
+        "Īfrīt - Enciclopedia - Treccani",
+        "https://www.treccani.it/enciclopedia/ifrit_%28Enciclopedia-Italiana%29/"
+      ]
+    ],
+    "more": [
+      109,
+      140
+    ],
+    "atlas": 5,
+    "cell": 9
+  },
+  {
+    "id": 119,
+    "name": "Ghul",
+    "regions": [
+      "Asia"
+    ],
+    "origin": "Arabia y Oriente Próximo",
+    "family": "Cambiaformas",
+    "kind": "Tradición oral",
+    "alias": "Ghul · ghoul",
+    "title": "El habitante de los parajes remotos",
+    "lead": "Criatura del imaginario árabe asociada a lugares desolados y engaños a viajeros.",
+    "story": "En relatos literarios, puede adoptar distintas apariencias y atraer a quienes atraviesan parajes solitarios.",
+    "note": "La imagen moderna de un muerto devorador de cadáveres no recoge todas sus características tradicionales.",
+    "sources": [
+      [
+        "ḠUL - Encyclopaedia Iranica",
+        "https://www.iranicaonline.org/articles/gul/"
+      ]
+    ],
+    "more": [
+      2,
+      108
+    ],
+    "atlas": 5,
+    "cell": 10
+  },
+  {
+    "id": 120,
+    "name": "Manticora",
+    "regions": [
+      "Europa",
+      "Asia"
+    ],
+    "origin": "Persia y tradición clásica",
+    "family": "Híbridos",
+    "kind": "Mitología",
+    "alias": "Martichoras",
+    "title": "El león de rostro humano",
+    "lead": "Bestia legendaria descrita por autores clásicos como animal con cuerpo de león y rostro humano.",
+    "story": "Sus descripciones circularon en textos antiguos sobre regiones orientales y llegaron a bestiarios medievales.",
+    "note": "Las alas y otros rasgos de muchas mantícoras modernas son añadidos posteriores.",
+    "sources": [
+      [
+        "Mantícora",
+        "https://www.worldhistory.org/trans/es/1-20988/manticora/"
+      ]
+    ],
+    "more": [
+      3,
+      61
+    ],
+    "atlas": 5,
+    "cell": 11
+  },
+  {
+    "id": 121,
+    "name": "Wendigo",
+    "regions": [
+      "América"
+    ],
+    "origin": "Pueblos algonquinos de Norteamérica",
+    "family": "Espíritus",
+    "kind": "Tradición oral",
+    "alias": "Windigo · wiindigoo",
+    "title": "El hambre que no termina",
+    "lead": "Figura de tradiciones algonquinas vinculada al hambre extrema, el aislamiento y la ruptura de obligaciones comunitarias.",
+    "story": "Distintas comunidades cuentan relatos propios sobre sus efectos y su significado social.",
+    "note": "La criatura con cráneo de ciervo de la ficción moderna no es una representación tradicional universal; se trata de relatos culturales vivos.",
+    "sources": [
+      [
+        "Encyclopedia of American Folklore · Windigo",
+        "https://erenow.org/common/american-myths-legends-tall-tales-3-volumes-encyclopedia-american-folklore/465.php"
+      ]
+    ],
+    "more": [
+      7,
+      123
+    ],
+    "atlas": 6,
+    "cell": 0
+  },
+  {
+    "id": 122,
+    "name": "Mothman",
+    "regions": [
+      "América"
+    ],
+    "origin": "Virginia Occidental, Estados Unidos",
+    "family": "Críptidos",
+    "kind": "Leyenda moderna",
+    "alias": "Hombre polilla",
+    "title": "Una silueta sobre Point Pleasant",
+    "lead": "Figura alada de una leyenda contemporánea nacida de testimonios y noticias en la década de 1960.",
+    "story": "La prensa, libros y películas relacionaron los avistamientos con el pueblo de Point Pleasant y otros acontecimientos.",
+    "note": "No existe prueba científica de que haya sido un animal o ser desconocido.",
+    "sources": [
+      [
+        "e-WV - Mothman",
+        "https://wvencprod.wvnet.edu/entries/1369"
+      ]
+    ],
+    "more": [
+      39,
+      40
+    ],
+    "atlas": 6,
+    "cell": 1
+  },
+  {
+    "id": 123,
+    "name": "El Silbón",
+    "regions": [
+      "América"
+    ],
+    "origin": "Venezuela y Colombia",
+    "family": "Espíritus",
+    "kind": "Tradición oral",
+    "alias": "El silbador",
+    "title": "El silbido de los llanos",
+    "lead": "Aparecido de los relatos de los Llanos, reconocido por un silbido que inquieta a quienes viajan de noche.",
+    "story": "Las versiones populares describen su origen como una historia de maldición y remordimiento familiar.",
+    "note": "Las distintas versiones del silbido y su distancia pertenecen a la lógica de la leyenda, no a hechos comprobados.",
+    "sources": [
+      [
+        "Banco de Contenidos",
+        "https://bancodecontenidos.mincultura.gov.co/FichaDocumental/?id=8987"
+      ]
+    ],
+    "more": [
+      7,
+      121
+    ],
+    "atlas": 6,
+    "cell": 2
+  },
+  {
+    "id": 124,
+    "name": "Cadejo",
+    "regions": [
+      "América"
+    ],
+    "origin": "Centroamérica",
+    "family": "Guardianes",
+    "kind": "Tradición oral",
+    "alias": "Cadejos",
+    "title": "Dos perros en la noche",
+    "lead": "Perro sobrenatural de las leyendas centroamericanas, frecuentemente representado en variantes claras y oscuras.",
+    "story": "En numerosos relatos protege o amenaza a viajeros nocturnos según su condición y la versión local.",
+    "note": "Los colores y cualidades no forman un sistema idéntico en todos los países.",
+    "sources": [
+      [
+        "CVC. Rinconete. Cultura y tradiciones. Bestiario latinoamericano (V). El Cadejo, por Alexander Priet",
+        "https://cvc.cervantes.es/el_rinconete/anteriores/noviembre_05/18112005_02.htm"
+      ]
+    ],
+    "more": [
+      42,
+      90
+    ],
+    "atlas": 6,
+    "cell": 3
+  },
+  {
+    "id": 125,
+    "name": "Nahual",
+    "regions": [
+      "América"
+    ],
+    "origin": "Mesoamérica",
+    "family": "Cambiaformas",
+    "kind": "Tradición oral",
+    "alias": "Nahualli · nagual",
+    "title": "El vínculo con el animal",
+    "lead": "Término de tradiciones mesoamericanas relacionado con transformaciones, relaciones espirituales y poderes rituales.",
+    "story": "En relatos populares se atribuye a ciertas personas la facultad de adoptar forma animal.",
+    "note": "Los significados cambian según pueblo y lengua; no debe reducirse a una categoría de hombres lobo.",
+    "sources": [
+      [
+        "Nahualli, imagen y representación",
+        "https://revistas.inah.gob.mx/index.php/dimension/article/view/2538"
+      ]
+    ],
+    "more": [
+      44,
+      129
+    ],
+    "atlas": 6,
+    "cell": 4
+  },
+  {
+    "id": 126,
+    "name": "Ciguapa",
+    "regions": [
+      "América"
+    ],
+    "origin": "República Dominicana",
+    "family": "Humanoides",
+    "kind": "Tradición oral",
+    "alias": "Ciguapas",
+    "title": "Las huellas invertidas",
+    "lead": "Figura femenina de leyendas dominicanas que se cuenta habita lugares montañosos y apartados.",
+    "story": "Una de sus características más conocidas son los pies orientados hacia atrás, que confunden a quienes siguen sus pasos.",
+    "note": "Su origen histórico es debatido; no puede atribuirse con certeza una procedencia taína a todas las versiones.",
+    "sources": [
+      [
+        "Mitos y creencias – Dominicana Online",
+        "https://www.dominicanaonline.org/cultura/mitos-creencias/"
+      ]
+    ],
+    "more": [
+      54,
+      91
+    ],
+    "atlas": 6,
+    "cell": 5
+  },
+  {
+    "id": 127,
+    "name": "Patasola",
+    "regions": [
+      "América"
+    ],
+    "origin": "Colombia",
+    "family": "Espíritus",
+    "kind": "Tradición oral",
+    "alias": "La Patasola",
+    "title": "La aparición de una pierna",
+    "lead": "Figura sobrenatural de relatos rurales colombianos asociada a montes y selvas.",
+    "story": "En distintas versiones adopta apariencia engañosa y su único pie revela su verdadera naturaleza.",
+    "note": "Existen interpretaciones locales diferentes; la figura no justifica la violencia ni el estigma contra mujeres.",
+    "sources": [
+      [
+        "CVC. Rinconete. Cultura y tradiciones. Bestiario latinoamericano (III). La Patasola, por Alexander P",
+        "https://cvc.cervantes.es/el_rinconete/anteriores/octubre_05/25102005_01.htm"
+      ]
+    ],
+    "more": [
+      7,
+      121
+    ],
+    "atlas": 6,
+    "cell": 6
+  },
+  {
+    "id": 128,
+    "name": "Sombrerón",
+    "regions": [
+      "América"
+    ],
+    "origin": "Guatemala y Centroamérica",
+    "family": "Espíritus",
+    "kind": "Tradición oral",
+    "alias": "El Sombrerón",
+    "title": "El músico de la calle",
+    "lead": "Personaje legendario reconocible por su gran sombrero y sus apariciones nocturnas.",
+    "story": "En cuentos guatemaltecos se relaciona con serenatas y con el trenzado de cabellos o crines.",
+    "note": "También hay relatos de sombrerones en otros países con características distintas.",
+    "sources": [
+      [
+        "MIGUEL ÁNGEL ASTURIAS",
+        "https://www.sicultura.gob.gt/wp-content/uploads/2022/04/Leyendas-de-Guatemala.pdf#page=60"
+      ]
+    ],
+    "more": [
+      7,
+      121
+    ],
+    "atlas": 6,
+    "cell": 7
+  },
+  {
+    "id": 129,
+    "name": "Tunda",
+    "regions": [
+      "América"
+    ],
+    "origin": "Pacífico colombiano y ecuatoriano",
+    "family": "Cambiaformas",
+    "kind": "Tradición oral",
+    "alias": "La Tunda",
+    "title": "La voz familiar del monte",
+    "lead": "Figura de tradición oral afrodescendiente del Pacífico, a la que se atribuye la capacidad de adoptar formas conocidas.",
+    "story": "Los cuentos relatan cómo alguien se pierde en el bosque tras confundirla con una persona cercana.",
+    "note": "Es una tradición cultural viva; su representación cambia y merece contexto local.",
+    "sources": [
+      [
+        "PORTADILLA",
+        "https://recursos.educacion.gob.ec/wp-content/uploads/etnoeducacion/95041_PL_CUADERNO-AFRO-ECUATORIANA_HP-PORTADA.pdf#page=69"
+      ]
+    ],
+    "more": [
+      44,
+      125
+    ],
+    "atlas": 6,
+    "cell": 8
+  },
+  {
+    "id": 130,
+    "name": "Pombero",
+    "regions": [
+      "América"
+    ],
+    "origin": "Paraguay y nordeste argentino",
+    "family": "Espíritus",
+    "kind": "Tradición oral",
+    "alias": "Pombéro",
+    "title": "El vigilante de la noche",
+    "lead": "Ser popular de relatos guaraníes y rurales, asociado al monte, los silbidos y los espacios domésticos.",
+    "story": "Puede resultar protector o travieso; las historias hablan de respetar su territorio y su presencia.",
+    "note": "Los atributos varían entre recopilaciones y comunidades de Paraguay y Argentina.",
+    "sources": [
+      [
+        "Textos Narrativos | 'ELE'",
+        "https://ele.chaco.gob.ar/mod/book/tool/print/index.php?chapterid=2643&id=83890"
+      ]
+    ],
+    "more": [
+      7,
+      121
+    ],
+    "atlas": 6,
+    "cell": 9
+  },
+  {
+    "id": 131,
+    "name": "Mapinguarí",
+    "regions": [
+      "América"
+    ],
+    "origin": "Amazonia",
+    "family": "Críptidos",
+    "kind": "Tradición oral",
+    "alias": "Mapinguari",
+    "title": "La presencia del bosque",
+    "lead": "Criatura de leyendas amazónicas descrita como un ser formidable que recorre la selva.",
+    "story": "Algunos relatos la relacionan con olores intensos y un cuerpo resistente; otros presentan rasgos diferentes.",
+    "note": "Las hipótesis que lo relacionan con animales extintos no son una confirmación científica.",
+    "sources": [
+      [
+        "Revista Discente dos Cursos de História da Universidade Federal do Acre, Das Amazônias, v.9, n.1, (j",
+        "https://periodicos.ufac.br/index.php/amazonicas/article/download/9477/5506#page=2"
+      ]
+    ],
+    "more": [
+      39,
+      40
+    ],
+    "atlas": 6,
+    "cell": 10
+  },
+  {
+    "id": 132,
+    "name": "Piasa",
+    "regions": [
+      "América"
+    ],
+    "origin": "Illinois, Estados Unidos",
+    "family": "Híbridos",
+    "kind": "Tradición oral",
+    "alias": "Piasa Bird",
+    "title": "La pintura sobre el río",
+    "lead": "Figura monstruosa popularmente asociada con pinturas rupestres del río Misisipi cerca de Alton.",
+    "story": "La historia moderna del Piasa se desarrolló a través de relatos escritos y reconstrucciones de arte local.",
+    "note": "No todas las interpretaciones actuales reflejan fielmente tradiciones indígenas originales.",
+    "sources": [
+      [
+        "Piasa Bird | Mythic Mississippi Project - University of Illinois at Urbana-Champaign",
+        "https://mythicmississippi.illinois.edu/native-illinois/piasa-bird/"
+      ]
+    ],
+    "more": [
+      22,
+      3
+    ],
+    "atlas": 6,
+    "cell": 11
+  },
+  {
+    "id": 133,
+    "name": "Gárgola",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Europa medieval",
+    "family": "Guardianes",
+    "kind": "Literatura",
+    "alias": "Gargouille",
+    "title": "El guardián de piedra",
+    "lead": "Escultura arquitectónica que en su sentido técnico conduce el agua lejos de un edificio.",
+    "story": "Las figuras grotescas de edificios góticos inspiraron relatos modernos de estatuas que cobran vida.",
+    "note": "No toda figura monstruosa de una catedral es una gárgola; las que no conducen agua son grotescos.",
+    "sources": [
+      [
+        "Tesauros - Diccionarios del patrimonio cultural de España - Gárgola",
+        "https://tesauros.cultura.gob.es/tesauros/bienesculturales/1001185.html"
+      ]
+    ],
+    "more": [
+      63,
+      79
+    ],
+    "atlas": 7,
+    "cell": 0
+  },
+  {
+    "id": 134,
+    "name": "Liche",
+    "regions": [
+      "Europa",
+      "América"
+    ],
+    "origin": "Fantasía moderna",
+    "family": "No muertos",
+    "kind": "Literatura",
+    "alias": "Lich",
+    "title": "El mago que desafía a la muerte",
+    "lead": "Figura de ficción que suele representar a un hechicero que continúa existiendo después de morir.",
+    "story": "Las novelas y los juegos desarrollaron distintas formas de vincular su persistencia a magia u objetos.",
+    "note": "No constituye una especie única del folclore antiguo: el término inglés lich tuvo originalmente el sentido de cadáver.",
+    "sources": [
+      [
+        "Liche - Seres Mitológicos y Fantásticos",
+        "https://www.seresmitologicos.net/muertos-vivientes/liche/"
+      ]
+    ],
+    "more": [
+      81,
+      88
+    ],
+    "atlas": 7,
+    "cell": 1
+  },
+  {
+    "id": 135,
+    "name": "Hipogrifo",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Italia, literatura renacentista",
+    "family": "Híbridos",
+    "kind": "Literatura",
+    "alias": "Hippogriff",
+    "title": "El caballo imposible",
+    "lead": "Criatura con rasgos de grifo y caballo, famosa por aparecer en el poema Orlando furioso de Ludovico Ariosto.",
+    "story": "Los personajes del poema lo montan para viajar por el aire en una aventura de maravillas.",
+    "note": "Su popularidad moderna no debe confundirse con la del grifo de la mitología antigua.",
+    "sources": [
+      [
+        "Brewer, Dictionary of Phrase and Fable · Hippogriff",
+        "https://words.fromoldbooks.org/Brewer-DictionaryOfPhraseAndFable/h/hippogriff.html"
+      ]
+    ],
+    "more": [
+      3,
+      61
+    ],
+    "atlas": 7,
+    "cell": 2
+  },
+  {
+    "id": 136,
+    "name": "Fuego fatuo",
+    "regions": [
+      "Europa",
+      "América"
+    ],
+    "origin": "Europa y otras regiones",
+    "family": "Espíritus",
+    "kind": "Tradición oral",
+    "alias": "Will-o’-the-wisp · ignis fatuus",
+    "title": "La luz que extravía",
+    "lead": "Luces misteriosas asociadas a pantanos y caminos nocturnos en numerosas tradiciones.",
+    "story": "En cuentos populares actúan como engañosas guías, almas o espíritus que alejan al caminante de su ruta.",
+    "note": "Las observaciones de luces tienen posibles explicaciones naturales; la leyenda no demuestra una causa sobrenatural.",
+    "sources": [
+      [
+        "The Concept of Postmortem Retribution: The Surveyor's Soul as ignis fatuus (in Lithuanian Material)",
+        "https://www.helsinki.fi/assets/drupal/2022-12/rmn_12-13_2016-2017.pdf#page=165"
+      ]
+    ],
+    "more": [
+      1,
+      7
+    ],
+    "atlas": 7,
+    "cell": 3
+  },
+  {
+    "id": 137,
+    "name": "Zombi",
+    "regions": [
+      "América"
+    ],
+    "origin": "Haití y ficción mundial",
+    "family": "No muertos",
+    "kind": "Tradición oral",
+    "alias": "Zonbi",
+    "title": "El retorno y la pérdida de voluntad",
+    "lead": "Figura de tradiciones haitianas relacionada con prácticas y relatos sobre la pérdida de autonomía; posee un contexto religioso y social particular.",
+    "story": "El cine internacional transformó el concepto en hordas de muertos vivientes y epidemias ficticias.",
+    "note": "La tradición haitiana no debe confundirse con la ficción de terror ni caricaturizar al vudú.",
+    "sources": [
+      [
+        "Lo que la ciencia sabe de los zombis",
+        "https://www.agenciasinc.es/Reportajes/Lo-que-la-ciencia-sabe-de-los-zombis"
+      ]
+    ],
+    "more": [
+      134,
+      35
+    ],
+    "atlas": 7,
+    "cell": 4
+  },
+  {
+    "id": 138,
+    "name": "Espectro",
+    "regions": [
+      "Europa",
+      "América"
+    ],
+    "origin": "Europa y tradición global",
+    "family": "Espíritus",
+    "kind": "Tradición oral",
+    "alias": "Aparecido · apparition",
+    "title": "Una presencia sin cuerpo",
+    "lead": "Nombre amplio para una aparición de una persona difunta u otra presencia sobrenatural.",
+    "story": "Los relatos de espectros pueden relacionarse con memoria, duelo y lugares asociados a alguien fallecido.",
+    "note": "La palabra se solapa con fantasma; esta ficha destaca su representación como aparición visible e inmaterial.",
+    "sources": [
+      [
+        "RAE · Espectro",
+        "https://temporalweb.asale.org/diccionario-estudiante/espectro"
+      ]
+    ],
+    "more": [
+      1,
+      7
+    ],
+    "atlas": 7,
+    "cell": 5
+  },
+  {
+    "id": 139,
+    "name": "Poltergeist",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Europa germánica",
+    "family": "Espíritus",
+    "kind": "Leyenda moderna",
+    "alias": "Espíritu ruidoso",
+    "title": "Los ruidos de la casa",
+    "lead": "Nombre alemán popularizado para fenómenos supuestamente paranormales como golpes o movimientos de objetos.",
+    "story": "Los relatos suelen centrarse en una vivienda y en experiencias difíciles de interpretar por sus habitantes.",
+    "note": "No hay evidencia científica reproducible de una causa sobrenatural; las explicaciones pueden variar.",
+    "sources": [
+      [
+        "Poltergeist - Enciclopedia - Treccani",
+        "https://www.treccani.it/enciclopedia/poltergeist/"
+      ]
+    ],
+    "more": [
+      1,
+      14
+    ],
+    "atlas": 7,
+    "cell": 6
+  },
+  {
+    "id": 140,
+    "name": "Demonio",
+    "regions": [
+      "Europa",
+      "Asia",
+      "África",
+      "América",
+      "Oceanía"
+    ],
+    "origin": "Tradiciones religiosas y literatura",
+    "family": "Espíritus",
+    "kind": "Tradición viva",
+    "alias": "Daímōn · demon",
+    "title": "El espíritu ambiguo",
+    "lead": "Categoría muy amplia de seres espirituales, frecuentemente negativos en algunas tradiciones religiosas.",
+    "story": "Las religiones y culturas atribuyen a estas figuras orígenes, funciones y naturalezas diferentes.",
+    "note": "El término griego daímōn no equivalía siempre a un espíritu maligno; no se puede aplicar una definición única.",
+    "sources": [
+      [
+        "Demonology, 1500–1660 (Chapter 22) - The Cambridge History of Christianity",
+        "https://www.cambridge.org/core/books/abs/cambridge-history-of-christianity/demonology-15001660/1C9CAEA1E975FA528959F3A88D500438"
+      ]
+    ],
+    "more": [
+      4,
+      109
+    ],
+    "atlas": 7,
+    "cell": 7
+  },
+  {
+    "id": 141,
+    "name": "Íncubo",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Europa medieval",
+    "family": "Espíritus",
+    "kind": "Tradición oral",
+    "alias": "Incubus",
+    "title": "La presencia de la noche",
+    "lead": "Figura de creencias medievales europeas asociada a experiencias nocturnas y a un espíritu de apariencia masculina.",
+    "story": "Los relatos se empleaban para interpretar sueños, sensaciones de presencia y experiencias perturbadoras del sueño.",
+    "note": "La parálisis del sueño puede producir sensaciones parecidas; la leyenda no es una explicación médica.",
+    "sources": [
+      [
+        "íncubo | EGU - Enciclopedia Galega Universal",
+        "https://egu.xunta.gal/gl/termo/137476/incubo"
+      ]
+    ],
+    "more": [
+      142,
+      1
+    ],
+    "atlas": 7,
+    "cell": 8
+  },
+  {
+    "id": 142,
+    "name": "Súcubo",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Europa medieval",
+    "family": "Espíritus",
+    "kind": "Tradición oral",
+    "alias": "Succubus",
+    "title": "La ilusión del sueño",
+    "lead": "Figura de relatos medievales con apariencia femenina vinculada a sueños y tentaciones nocturnas.",
+    "story": "En la literatura posterior se convirtió en un personaje sobrenatural con funciones variadas.",
+    "note": "Es una construcción cultural histórica y no describe a ninguna persona o grupo real.",
+    "sources": [
+      [
+        "súcubo | EGU - Enciclopedia Galega Universal",
+        "https://egu.xunta.gal/es/termo/188942/sucubo"
+      ]
+    ],
+    "more": [
+      141,
+      1
+    ],
+    "atlas": 7,
+    "cell": 9
+  },
+  {
+    "id": 143,
+    "name": "Elemental",
+    "regions": [
+      "Europa",
+      "América"
+    ],
+    "origin": "Europa renacentista y fantasía",
+    "family": "Espíritus",
+    "kind": "Literatura",
+    "alias": "Genio de los elementos",
+    "title": "Los espíritus de la materia",
+    "lead": "Clase de seres vinculados a los elementos de antiguas filosofías naturales: tierra, agua, aire y fuego.",
+    "story": "Paracelso elaboró una conocida clasificación de espíritus elementales, reelaborada luego por el esoterismo y la fantasía.",
+    "note": "La clasificación no es una teoría científica ni pertenece por igual a todas las culturas.",
+    "sources": [
+      [
+        "Universidad de Oxford · Tradición de los espíritus elementales",
+        "https://ora.ox.ac.uk/objects/uuid%3A6d0221be-0af8-49e4-a21e-ffc02e58665c/files/d6q182m13g#page=26"
+      ]
+    ],
+    "more": [
+      14,
+      1
+    ],
+    "atlas": 7,
+    "cell": 10
+  },
+  {
+    "id": 144,
+    "name": "Ogro",
+    "regions": [
+      "Europa"
+    ],
+    "origin": "Europa",
+    "family": "Gigantes",
+    "kind": "Tradición oral",
+    "alias": "Ogre",
+    "title": "El devorador de los cuentos",
+    "lead": "Gigante humanoide de cuentos populares europeos al que suelen atribuirse fuerza y apetito extraordinarios.",
+    "story": "En cuentos literarios franceses y de otras regiones, el ogro pone a prueba el ingenio del protagonista.",
+    "note": "Los ogros amables de la ficción contemporánea son nuevas interpretaciones de esta figura.",
+    "sources": [
+      [
+        "Fundación Joaquín Díaz - Revista de Folklore",
+        "https://funjdiaz.net/folklore/07ficha.php?ID=1951&NUM=195"
+      ]
+    ],
+    "more": [
+      17,
+      98
+    ],
+    "atlas": 7,
+    "cell": 11
   }
 ];

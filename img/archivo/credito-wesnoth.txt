@@ -1,0 +1,7 @@
+Wesnothlich.png — Kitty (Kathrin Polikeit) y Girgistan (Christian Sirviö), 2009.
+Se conserva el PNG original publicado en Wikimedia Commons, sin modificación:
+https://commons.wikimedia.org/wiki/File:Wesnothlich.png
+Fuente de la obra: https://github.com/wesnoth/wesnoth/commit/94cee0959660349e397314f3c48815a21e875a2
+Licencia: GNU General Public License, versión 2 o posterior.
+Copia local: licencia-wesnoth-GPL-2.txt
+Esta licencia corresponde exclusivamente a esta imagen; el resto del sitio conserva sus respectivas condiciones.

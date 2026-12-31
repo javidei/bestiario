@@ -374,7 +374,7 @@ function archivoView(f,d){
       <section id="tipos"><h3>Variantes y tradiciones</h3><div class="vamp-types">${blocks(d.tipos)}</div></section>
       <section id="rasgos"><h3>Características y poderes</h3><div class="vamp-types">${blocks(d.rasgos)}</div></section>
       <section id="relatos"><h3>Relatos y leyendas</h3><div class="archive-stories">${blocks(d.relatos)}</div></section>
-      <section id="famosos"><h3>Figuras célebres del mito</h3><div class="vamp-characters">${blocks(d.celebridades)}</div></section>
+      <section id="famosos"><h3>Figuras célebres del mito</h3><div class="vamp-characters">${blocks(d.celebridades)}</div>${revisionPersonajes(d)}</section>
       <section id="fuentes-v"><h3>Fuentes y lecturas</h3><ol class="vamp-sources">${d.fuentes.map(([h,u])=>`<li><a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(h)} ${icon('external')}</a></li>`).join('')}</ol><h4>Créditos de las imágenes</h4><p>Imágenes históricas, artísticas y documentales procedentes de Wikimedia Commons. Se alojan en Arcana y cada una enlaza su ficha original con autoría y condiciones de reutilización. La portada pertenece a las ilustraciones originales del bestiario, creadas con IA; las imágenes de esta galería proceden de fuentes externas.</p></section>
     </div></div>`;
 }

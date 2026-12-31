@@ -357,7 +357,7 @@ const archivoSections=[['origen','Historia'],['galeria','Galería'],['tipos','Va
 function archiveGallery(d,i=0){
   const a=d.gallery[i];
   const license=a.licenseUrl?`<a href="${esc(a.licenseUrl)}" target="_blank" rel="noopener noreferrer">${esc(a.license)}</a>`:esc(a.license);
-  return `<figure class="vamp-viewer"><a href="${esc(a.src)}" target="_blank" rel="noopener" aria-label="Abrir imagen completa"><img src="${esc(a.src)}" alt="${esc(a.title)}" decoding="async"></a><figcaption><span class="vamp-kicker">${esc(a.type)} · ${esc(a.date)}</span><h4>${esc(a.title)}</h4><p class="vamp-credit">${esc(a.credit)} · ${license}</p><a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">Ver ficha original y licencia ${icon('external')}</a></figcaption></figure>`;
+  return `<figure class="vamp-viewer"><a href="${esc(a.src)}" target="_blank" rel="noopener" aria-label="Abrir imagen completa"><img src="${esc(a.src)}" alt="${esc(a.title)}" decoding="async"></a><figcaption><span class="vamp-kicker">${esc(a.type)} · ${esc(a.date)}</span><h4>${esc(a.title)}</h4>${a.desc?`<p>${esc(a.desc)}</p>`:''}<p class="vamp-credit">${esc(a.credit)} · ${license}</p><a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">Ver ficha original y licencia ${icon('external')}</a></figcaption></figure>`;
 }
 function archivoView(f,d){
   const blocks=(items)=>items.map(([h,t])=>`<div><h4>${esc(h)}</h4><p>${esc(t)}</p></div>`).join('');

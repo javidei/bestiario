@@ -36,8 +36,6 @@ for(const select of [family,kind]){
 }
 $('#regions').innerHTML=regions.map((r,i)=>`<button data-region="${r}">${i===0?icon('globe'):i===7?icon('planet'):''}${r}</button>`).join('');
 function artwork(f,variant=0){
-  if(fichasExtendidas[f.id]){const a=fichasExtendidas[f.id].gallery[0];return `<span class="art art-archive" role="img" aria-label="${esc(a.title)}" style="background-image:url(${esc(a.src)})"></span>`;}
-  if(dossiers[f.id])return '<span class="art art-archive" role="img" aria-label="Fotograma de Nosferatu (1922)" style="background-image:url(img/vampiro/orlok.jpg)"></span>';
   if(f.atlas){const n=f.cell+12*variant;return `<span class="art art-new" role="img" aria-label="${variant?'Escena de':'Retrato de'} ${esc(f.name)}" style="background-image:url(img/atlas-${f.atlas}.webp);background-position:${n%4*100/3}% ${Math.floor(n/4)*20}%"></span>`;}
   const n=f.id-1;
   return `<span class="art" role="img" aria-label="Ilustración de ${f.name}" style="background-image:url(img/lamina-${1+Math.floor(n/12)}.webp);background-position:${n%4*100/3}% ${Math.floor(n%12/4)*50}%"></span>`;
@@ -132,7 +130,7 @@ document.addEventListener('click',e=>{
   else if(b.id==='about')location.hash='fuentes';
 });
 const about=`<div class="copy"><div class="label">Arcana</div><h2 id="name">Cómo leer el bestiario</h2>
-<p>Estas ${fichas.length} fichas reúnen relatos orales, testimonios históricos, tradiciones religiosas vivas, literatura y leyendas modernas. La mayoría de las ilustraciones de las fichas breves se han creado con IA y se toman libertades artísticas. Las fichas ampliadas utilizan exclusivamente imágenes de archivo con créditos y fuentes reales. Otras fichas incluyen un retrato y una escena alternativa.</p>
+<p>Estas ${fichas.length} fichas reúnen relatos orales, testimonios históricos, tradiciones religiosas vivas, literatura y leyendas modernas. La mayoría de las ilustraciones de las fichas breves se han creado con IA y se toman libertades artísticas. Las fichas ampliadas conservan las ilustraciones originales en la portada e incluyen galerías de archivo con créditos y fuentes reales. Otras fichas incluyen un retrato y una escena alternativa.</p>
 <h3>El lugar y el relato</h3><p>Una región indica dónde se cuenta una historia o dónde se sitúa. Cuando son lugares distintos, como en el Ningen, la ficha explica la diferencia. Una misma criatura puede aparecer en varias regiones.</p>
 <h3>Lecturas y variantes</h3><p>Cada ficha enlaza las fuentes de su texto, desde museos y archivos hasta obras literarias y recopilaciones de folclore. Algunas están en otros idiomas o en PDF. Elegimos versiones concretas de cada tradición. Pueden existir otras en la misma comunidad.</p>
 <h3>Tu colección</h3><p>Los marcadores se guardan en este navegador si permite almacenamiento local. No necesitas cuenta. Puedes compartir cada ficha copiando su dirección.</p></div>`;

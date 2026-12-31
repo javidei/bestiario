@@ -285,3 +285,9 @@ dialog.reader-dossier{width:100%;max-width:100%;max-height:95dvh}.dossier-hero{g
 
 /* Un grabado histórico transparente necesita fondo de papel para conservar su legibilidad. */
 .archive-dossier img[src="img/archivo/84-22.png"]{background:#e8e1cf}
+
+/* Portadas originales del bestiario: conservar proporción de las láminas. */
+.dossier-cover.original-cover{align-self:center;min-height:0;height:auto;aspect-ratio:1;overflow:hidden;width:100%}
+.original-cover .art{transform:none;width:100%;height:auto;aspect-ratio:1}
+.original-cover .dossier-cover-credit{padding:22px 13px 10px;background:linear-gradient(transparent,#0b100de8)}
+@media(max-width:760px){.dossier-cover.original-cover{max-width:440px;justify-self:center}}

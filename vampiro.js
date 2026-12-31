@@ -42,7 +42,7 @@ function vampGallery(d,i=0){
 }
 function dossierView(f,d){
   return `<div class="dossier">
-    <div class="dossier-hero"><div class="dossier-cover"><img src="img/vampiro/orlok.jpg" alt="Max Schreck como el conde Orlok en Nosferatu (1922)"><div class="dossier-cover-credit">Nosferatu · 1922 · F. W. Murnau</div></div>
+    <div class="dossier-hero"><div class="dossier-cover original-cover">${artwork(f)}<div class="dossier-cover-credit">Ilustración original · IA</div></div>
       <div class="dossier-heading"><div class="label">Ficha ${String(f.id).padStart(2,'0')} · Folclore y literatura</div><h2 id="name">Vampiro</h2><p class="dossier-subtitle">${d.subtitle}</p><p>${d.intro}</p>
       <dl class="dossier-facts"><div><dt>Origen cultural</dt><dd>Europa oriental y Balcanes</dd></div><div><dt>Naturaleza</dt><dd>Muerto inquieto / no muerto</dd></div><div><dt>Otros nombres</dt><dd>Vampir, upir, strigoi (según tradición)</dd></div><div><dt>Presencia en la cultura</dt><dd>Folclore, literatura gótica y cine</dd></div></dl>
       <div class="dossier-actions">${bookmark(f)}<button data-section="galeria">Ver las ${d.gallery.length} imágenes de archivo ${icon('next')}</button></div></div>

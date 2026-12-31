@@ -360,10 +360,9 @@ function archiveGallery(d,i=0){
   return `<figure class="vamp-viewer"><a href="${esc(a.src)}" target="_blank" rel="noopener" aria-label="Abrir imagen completa"><img src="${esc(a.src)}" alt="${esc(a.title)}" decoding="async"></a><figcaption><span class="vamp-kicker">${esc(a.type)} · ${esc(a.date)}</span><h4>${esc(a.title)}</h4><p class="vamp-credit">${esc(a.credit)} · ${license}</p><a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">Ver ficha original y licencia ${icon('external')}</a></figcaption></figure>`;
 }
 function archivoView(f,d){
-  const a=d.gallery[0];
   const blocks=(items)=>items.map(([h,t])=>`<div><h4>${esc(h)}</h4><p>${esc(t)}</p></div>`).join('');
   return `<div class="dossier archive-dossier">
-    <div class="dossier-hero"><div class="dossier-cover archive-cover"><img src="${esc(a.src)}" alt="${esc(a.title)}"><div class="dossier-cover-credit">${esc(a.credit)} · ${esc(a.date)}</div></div>
+    <div class="dossier-hero"><div class="dossier-cover original-cover">${artwork(f)}<div class="dossier-cover-credit">Ilustración original · IA</div></div>
       <div class="dossier-heading"><div class="label">Ficha ${String(f.id).padStart(2,'0')} · ${esc(f.kind)}</div><h2 id="name">${esc(f.name)}</h2><p class="dossier-subtitle">${esc(d.sub)}</p><p>${esc(d.intro)}</p>
       <dl class="dossier-facts"><div><dt>Origen cultural</dt><dd>${esc(f.origin)}</dd></div><div><dt>Familia</dt><dd>${esc(f.family)}</dd></div><div><dt>Otros nombres</dt><dd>${esc(f.alias||f.name)}</dd></div><div><dt>Tradición</dt><dd>${esc(f.kind)}</dd></div></dl>
       <div class="dossier-actions">${bookmark(f)}<button data-section="galeria">Ver las ${d.gallery.length} imágenes de archivo ${icon('next')}</button></div></div>
@@ -376,6 +375,6 @@ function archivoView(f,d){
       <section id="rasgos"><h3>Características y poderes</h3><div class="vamp-types">${blocks(d.rasgos)}</div></section>
       <section id="relatos"><h3>Relatos y leyendas</h3><div class="archive-stories">${blocks(d.relatos)}</div></section>
       <section id="famosos"><h3>Figuras célebres del mito</h3><div class="vamp-characters">${blocks(d.celebridades)}</div></section>
-      <section id="fuentes-v"><h3>Fuentes y lecturas</h3><ol class="vamp-sources">${d.fuentes.map(([h,u])=>`<li><a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(h)} ${icon('external')}</a></li>`).join('')}</ol><h4>Créditos de las imágenes</h4><p>Imágenes históricas, artísticas y documentales procedentes de Wikimedia Commons. Se alojan en Arcana y cada una enlaza su ficha original con autoría y condiciones de reutilización. No se han generado imágenes para esta ficha.</p></section>
+      <section id="fuentes-v"><h3>Fuentes y lecturas</h3><ol class="vamp-sources">${d.fuentes.map(([h,u])=>`<li><a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(h)} ${icon('external')}</a></li>`).join('')}</ol><h4>Créditos de las imágenes</h4><p>Imágenes históricas, artísticas y documentales procedentes de Wikimedia Commons. Se alojan en Arcana y cada una enlaza su ficha original con autoría y condiciones de reutilización. La portada pertenece a las ilustraciones originales del bestiario, creadas con IA; las imágenes de esta galería proceden de fuentes externas.</p></section>
     </div></div>`;
 }
